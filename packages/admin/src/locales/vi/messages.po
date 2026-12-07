@@ -162,7 +162,7 @@ msgid "\"{0}\" will be removed from this menu. This action cannot be undone."
 msgstr "\"{0}\" sẽ bị xoá khỏi menu này. Hành động này không thể hoàn tác."
 
 #. placeholder {0}: widget.title || t`Untitled Widget`
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "\"{0}\" will be removed from this widget area. This action cannot be undone."
 msgstr "\"{0}\" sẽ bị gỡ khỏi khu vực tiện ích này. Không thể hoàn tác."
 
@@ -1411,7 +1411,7 @@ msgstr "Một bước đã thất bại và sẽ được thử lại ({0})."
 msgid "A value does not fit this site’s database"
 msgstr "Một giá trị vượt quá giới hạn cơ sở dữ liệu của trang web này"
 
-#: packages/admin/src/components/Widgets.tsx:479
+#: packages/admin/src/components/Widgets.tsx:492
 msgid "A widget area is a place in your theme, such as a sidebar, that holds widgets."
 msgstr "Khu vực tiện ích là vị trí trong giao diện (như thanh bên) dùng để chứa các tiện ích."
 
@@ -1818,7 +1818,7 @@ msgstr "Thêm thuật ngữ"
 msgid "Add to posts"
 msgstr "Thêm vào bài viết"
 
-#: packages/admin/src/components/Widgets.tsx:472
+#: packages/admin/src/components/Widgets.tsx:485
 msgid "Add Widget Area"
 msgstr "Thêm khu vực tiện ích"
 
@@ -2293,7 +2293,7 @@ msgstr "Slug này đã được sử dụng bởi một mục khác. Vui lòng n
 msgid "Another user already uses this email address. Enter a different one."
 msgstr "Đã có tài khoản khác dùng địa chỉ email này. Hãy nhập địa chỉ khác."
 
-#: packages/admin/src/components/Widgets.tsx:307
+#: packages/admin/src/components/Widgets.tsx:319
 msgid "Another widget area already uses this name. Enter a different one."
 msgstr "Đã có khu vực tiện ích khác dùng tên này. Hãy nhập tên khác."
 
@@ -2318,7 +2318,7 @@ msgstr ""
 msgid "API Tokens"
 msgstr "Token API"
 
-#: packages/admin/src/components/Widgets.tsx:513
+#: packages/admin/src/components/Widgets.tsx:526
 msgid "Appears on posts and pages"
 msgstr "Hiện trên bài viết và trang"
 
@@ -2394,7 +2394,7 @@ msgid "Archived"
 msgstr "Đã lưu trữ"
 
 #: packages/admin/src/components/AllowedTypesEditor.tsx:97
-#: packages/admin/src/components/Widgets.tsx:174
+#: packages/admin/src/components/Widgets.tsx:176
 msgid "Archives"
 msgstr "Lưu trữ"
 
@@ -2601,7 +2601,7 @@ msgstr "Có ở {0}"
 msgid "Available Providers"
 msgstr "Nhà cung cấp có sẵn"
 
-#: packages/admin/src/components/Widgets.tsx:542
+#: packages/admin/src/components/Widgets.tsx:555
 msgid "Available Widgets"
 msgstr "Tiện ích có sẵn"
 
@@ -2990,7 +2990,7 @@ msgstr ""
 #: packages/admin/src/components/TaxonomyManager.tsx:825
 #: packages/admin/src/components/TaxonomyManager.tsx:1021
 #: packages/admin/src/components/users/InviteUserModal.tsx:232
-#: packages/admin/src/components/Widgets.tsx:524
+#: packages/admin/src/components/Widgets.tsx:537
 #: packages/admin/src/components/WordPressImport.tsx:1967
 #: packages/admin/src/locales/KumoTranslationsProvider.tsx:14
 msgid "Cancel"
@@ -3061,7 +3061,7 @@ msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "Đang chuẩn bị ghi nhận nơi dùng tệp. Vui lòng tạm dừng sửa nội dung cho đến khi thiết lập xong."
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:205
-#: packages/admin/src/components/Widgets.tsx:151
+#: packages/admin/src/components/Widgets.tsx:153
 msgid "Categories"
 msgstr "Chuyên mục"
 
@@ -3630,6 +3630,10 @@ msgstr "Thu gọn tất cả"
 msgid "Collapse details"
 msgstr "Thu gọn chi tiết"
 
+#: packages/admin/src/components/Widgets.tsx:951
+msgid "Collapsing this widget will discard your unsaved changes."
+msgstr ""
+
 #: packages/admin/src/components/users/InviteUserModal.tsx:187
 msgid "colleague@example.com"
 msgstr "colleague@example.com"
@@ -3772,7 +3776,7 @@ msgstr "Hoàn tất"
 msgid "Complete signup"
 msgstr "Hoàn tất đăng ký"
 
-#: packages/admin/src/components/Widgets.tsx:1018
+#: packages/admin/src/components/Widgets.tsx:1089
 msgid "Component"
 msgstr "Thành phần"
 
@@ -3860,12 +3864,12 @@ msgstr "nội dung"
 #: packages/admin/src/components/Dashboard.tsx:499
 #: packages/admin/src/components/SectionEditor.tsx:197
 #: packages/admin/src/components/Sidebar.tsx:459
-#: packages/admin/src/components/Widgets.tsx:986
+#: packages/admin/src/components/Widgets.tsx:1057
 #: packages/admin/src/router.tsx:622
 msgid "Content"
 msgstr "Nội dung"
 
-#: packages/admin/src/components/Widgets.tsx:113
+#: packages/admin/src/components/Widgets.tsx:115
 msgid "Content Block"
 msgstr "Khối nội dung"
 
@@ -4280,7 +4284,7 @@ msgstr "Số lượng"
 #: packages/admin/src/components/MenuList.tsx:244
 #: packages/admin/src/components/Redirects.tsx:314
 #: packages/admin/src/components/TaxonomyManager.tsx:827
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Create"
 msgstr "Tạo"
 
@@ -4437,7 +4441,7 @@ msgstr "Tạo thuật ngữ phân loại và đổi cách phân loại nội dun
 msgid "Create Token"
 msgstr "Tạo token"
 
-#: packages/admin/src/components/Widgets.tsx:477
+#: packages/admin/src/components/Widgets.tsx:490
 msgid "Create Widget Area"
 msgstr "Tạo khu vực tiện ích"
 
@@ -4527,7 +4531,7 @@ msgstr "Đang tạo bản sao đã cắt..."
 #: packages/admin/src/components/Sections.tsx:306
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:561
 #: packages/admin/src/components/TaxonomyManager.tsx:1023
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Creating..."
 msgstr "Đang tạo..."
 
@@ -4751,8 +4755,8 @@ msgstr "Khai báo trong mã"
 #: packages/admin/src/components/TaxonomyManager.tsx:448
 #: packages/admin/src/components/TaxonomyManager.tsx:1414
 #: packages/admin/src/components/TaxonomyManager.tsx:1430
-#: packages/admin/src/components/Widgets.tsx:793
-#: packages/admin/src/components/Widgets.tsx:915
+#: packages/admin/src/components/Widgets.tsx:810
+#: packages/admin/src/components/Widgets.tsx:971
 #: packages/admin/src/routes/byline-schema.tsx:359
 #: packages/admin/src/routes/byline-schema.tsx:454
 msgid "Delete"
@@ -4778,7 +4782,7 @@ msgstr "Xoá “{0}”?"
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:343
 #: packages/admin/src/components/settings/BackupSettings.tsx:329
 #: packages/admin/src/components/TaxonomyManager.tsx:445
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:926
 #: packages/admin/src/routes/byline-schema.tsx:451
 msgid "Delete {0}"
 msgstr "Xoá {0}"
@@ -4794,7 +4798,7 @@ msgid "Delete {0} menu"
 msgstr "Xoá menu {0}"
 
 #. placeholder {0}: area.label
-#: packages/admin/src/components/Widgets.tsx:741
+#: packages/admin/src/components/Widgets.tsx:757
 msgid "Delete {0} widget area"
 msgstr "Xoá khu vực tiện ích {0}"
 
@@ -4943,11 +4947,11 @@ msgstr "Xoá phân loại"
 msgid "Delete video"
 msgstr "Xoá video"
 
-#: packages/admin/src/components/Widgets.tsx:791
+#: packages/admin/src/components/Widgets.tsx:808
 msgid "Delete Widget Area?"
 msgstr "Xoá khu vực tiện ích?"
 
-#: packages/admin/src/components/Widgets.tsx:913
+#: packages/admin/src/components/Widgets.tsx:969
 msgid "Delete widget?"
 msgstr "Xoá tiện ích?"
 
@@ -4988,8 +4992,8 @@ msgstr "Việc xoá \"{0}\" cũng sẽ xoá {1, plural, one {# giá trị đã l
 #: packages/admin/src/components/settings/BackupSettings.tsx:370
 #: packages/admin/src/components/TaxonomyManager.tsx:1415
 #: packages/admin/src/components/TaxonomyManager.tsx:1431
-#: packages/admin/src/components/Widgets.tsx:794
-#: packages/admin/src/components/Widgets.tsx:916
+#: packages/admin/src/components/Widgets.tsx:811
+#: packages/admin/src/components/Widgets.tsx:972
 #: packages/admin/src/routes/bylines.tsx:540
 msgid "Deleting..."
 msgstr "Đang xoá..."
@@ -5065,7 +5069,7 @@ msgstr "Mô tả mục đích của mẫu này..."
 #: packages/admin/src/components/RegistryPluginDetail.tsx:909
 #: packages/admin/src/components/SectionEditor.tsx:278
 #: packages/admin/src/components/Sections.tsx:289
-#: packages/admin/src/components/Widgets.tsx:511
+#: packages/admin/src/components/Widgets.tsx:524
 msgid "Description"
 msgstr "Mô tả"
 
@@ -5174,6 +5178,8 @@ msgid "Disallow AI training"
 msgstr "Không cho phép huấn luyện AI"
 
 #: packages/admin/src/components/MediaDetailPanel.tsx:1886
+#: packages/admin/src/components/Widgets.tsx:952
+#: packages/admin/src/components/Widgets.tsx:954
 msgid "Discard"
 msgstr "Huỷ bỏ"
 
@@ -5189,6 +5195,10 @@ msgstr "Huỷ các thay đổi?"
 #: packages/admin/src/components/ContentSettingsPanel.tsx:348
 msgid "Discard draft changes?"
 msgstr "Huỷ các thay đổi nháp?"
+
+#: packages/admin/src/components/Widgets.tsx:950
+msgid "Discard widget changes?"
+msgstr ""
 
 #: packages/admin/src/components/ContentSettingsPanel.tsx:351
 #: packages/admin/src/components/MediaDetailPanel.tsx:1887
@@ -5223,15 +5233,15 @@ msgstr "Bỏ qua lỗi mẫu"
 msgid "Dismiss table paste error"
 msgstr "Bỏ qua lỗi dán bảng"
 
-#: packages/admin/src/components/Widgets.tsx:142
+#: packages/admin/src/components/Widgets.tsx:144
 msgid "Display a list of recent posts"
 msgstr "Hiện danh sách bài viết gần đây"
 
-#: packages/admin/src/components/Widgets.tsx:120
+#: packages/admin/src/components/Widgets.tsx:122
 msgid "Display a navigation menu"
 msgstr "Hiện một menu điều hướng"
 
-#: packages/admin/src/components/Widgets.tsx:152
+#: packages/admin/src/components/Widgets.tsx:154
 msgid "Display category list"
 msgstr "Hiện danh sách chuyên mục"
 
@@ -5248,7 +5258,7 @@ msgstr "Kích thước hiển thị"
 msgid "Display Size"
 msgstr "Kích thước hiển thị"
 
-#: packages/admin/src/components/Widgets.tsx:160
+#: packages/admin/src/components/Widgets.tsx:162
 msgid "Display tag cloud"
 msgstr "Hiện đám mây thẻ"
 
@@ -5424,7 +5434,7 @@ msgstr "Kéo và thả tệp vào đây"
 msgid "Drag and drop or click to browse (.xml)"
 msgstr "Kéo thả hoặc bấm để chọn tệp (.xml)"
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drag here to add"
 msgstr "Kéo vào đây để thêm"
 
@@ -5435,15 +5445,15 @@ msgstr "Kéo để sắp xếp lại"
 #. placeholder {0}: field.label
 #. placeholder {0}: widget.title ?? t`widget`
 #: packages/admin/src/components/ContentTypeEditor.tsx:967
-#: packages/admin/src/components/Widgets.tsx:874
+#: packages/admin/src/components/Widgets.tsx:902
 msgid "Drag to reorder {0}"
 msgstr "Kéo để sắp xếp lại {0}"
 
-#: packages/admin/src/components/Widgets.tsx:781
+#: packages/admin/src/components/Widgets.tsx:798
 msgid "Drag widgets here to add them"
 msgstr "Kéo tiện ích vào đây để thêm"
 
-#: packages/admin/src/components/Widgets.tsx:543
+#: packages/admin/src/components/Widgets.tsx:556
 msgid "Drag widgets into an area to add them"
 msgstr "Kéo tiện ích vào một khu vực để thêm"
 
@@ -5467,7 +5477,7 @@ msgstr "Thả tệp vào đây để tải lên"
 msgid "Drop one image at a time."
 msgstr "Mỗi lần chỉ thả một ảnh."
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drop to add widget"
 msgstr "Thả để thêm tiện ích"
 
@@ -6070,7 +6080,7 @@ msgstr "Nhập URL đầy đủ, ví dụ https://example.com."
 #: packages/admin/src/components/MenuEditor.tsx:254
 #: packages/admin/src/components/MenuList.tsx:40
 #: packages/admin/src/components/TaxonomyManager.tsx:119
-#: packages/admin/src/components/Widgets.tsx:200
+#: packages/admin/src/components/Widgets.tsx:202
 msgid "Enter a label."
 msgstr "Nhập nhãn."
 
@@ -6083,7 +6093,7 @@ msgstr "Hãy nhập giá trị tối đa không nhỏ hơn giá trị tối thi�
 #: packages/admin/src/components/RelationForm.tsx:194
 #: packages/admin/src/components/TaxonomyManager.tsx:104
 #: packages/admin/src/components/TaxonomyManager.tsx:124
-#: packages/admin/src/components/Widgets.tsx:196
+#: packages/admin/src/components/Widgets.tsx:198
 msgid "Enter a name."
 msgstr "Nhập tên."
 
@@ -6260,11 +6270,11 @@ msgstr "mục nguồn"
 msgid "Error"
 msgstr "Lỗi"
 
-#: packages/admin/src/components/Widgets.tsx:287
+#: packages/admin/src/components/Widgets.tsx:299
 msgid "Error adding widget"
 msgstr "Lỗi khi thêm tiện ích"
 
-#: packages/admin/src/components/Widgets.tsx:365
+#: packages/admin/src/components/Widgets.tsx:377
 msgid "Error reordering widgets"
 msgstr "Lỗi khi sắp xếp lại tiện ích"
 
@@ -6272,7 +6282,7 @@ msgstr "Lỗi khi sắp xếp lại tiện ích"
 msgid "Error saving section"
 msgstr "Lỗi khi lưu mẫu"
 
-#: packages/admin/src/components/Widgets.tsx:856
+#: packages/admin/src/components/Widgets.tsx:884
 msgid "Error updating widget"
 msgstr "Lỗi khi cập nhật tiện ích"
 
@@ -7953,7 +7963,7 @@ msgstr "Nhóm"
 msgid "Group (optional)"
 msgstr "Nhóm (không bắt buộc)"
 
-#: packages/admin/src/components/Widgets.tsx:178
+#: packages/admin/src/components/Widgets.tsx:180
 msgid "Group by"
 msgstr "Nhóm theo"
 
@@ -8872,6 +8882,10 @@ msgstr "JSX"
 msgid "Keep aspect ratio"
 msgstr "Giữ nguyên tỷ lệ khung hình"
 
+#: packages/admin/src/components/Widgets.tsx:953
+msgid "Keep editing"
+msgstr ""
+
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:316
 msgid "Keep editing paused and deploy a compatible EmDash version before continuing."
 msgstr "Tạm dừng chỉnh sửa và triển khai một phiên bản EmDash tương thích trước khi tiếp tục."
@@ -8940,7 +8954,7 @@ msgstr "Kotlin"
 #: packages/admin/src/components/MenuList.tsx:203
 #: packages/admin/src/components/MenuList.tsx:206
 #: packages/admin/src/components/TaxonomyManager.tsx:962
-#: packages/admin/src/components/Widgets.tsx:501
+#: packages/admin/src/components/Widgets.tsx:514
 #: packages/admin/src/routes/byline-schema.tsx:224
 msgid "Label"
 msgstr "Nhãn"
@@ -9072,7 +9086,7 @@ msgstr "Thư viện"
 msgid "License"
 msgstr "Giấy phép"
 
-#: packages/admin/src/components/Widgets.tsx:181
+#: packages/admin/src/components/Widgets.tsx:183
 msgid "Limit"
 msgstr "Giới hạn"
 
@@ -9366,7 +9380,7 @@ msgstr "Đang tải kế hoạch nhập…"
 msgid "Loading usage"
 msgstr "Đang tải nơi dùng"
 
-#: packages/admin/src/components/Widgets.tsx:440
+#: packages/admin/src/components/Widgets.tsx:452
 msgid "Loading widgets..."
 msgstr "Đang tải tiện ích..."
 
@@ -9490,7 +9504,7 @@ msgstr "Lua"
 msgid "Main library"
 msgstr "Thư viện chính"
 
-#: packages/admin/src/components/Widgets.tsx:504
+#: packages/admin/src/components/Widgets.tsx:517
 msgid "Main Sidebar"
 msgstr "Thanh bên chính"
 
@@ -9508,7 +9522,7 @@ msgstr "Quản lý {0} cho {1}"
 msgid "Manage bylines in {entryLocale}"
 msgstr "Quản lý tác giả trong {entryLocale}"
 
-#: packages/admin/src/components/Widgets.tsx:458
+#: packages/admin/src/components/Widgets.tsx:471
 msgid "Manage content widgets in your widget areas"
 msgstr "Quản lý tiện ích nội dung trong khu vực tiện ích"
 
@@ -9620,7 +9634,7 @@ msgstr "Tối đa"
 msgid "Maximum blocks"
 msgstr "Số khối tối đa"
 
-#: packages/admin/src/components/Widgets.tsx:163
+#: packages/admin/src/components/Widgets.tsx:165
 msgid "Maximum tags"
 msgstr "Số thẻ tối đa"
 
@@ -9740,8 +9754,8 @@ msgstr ""
 msgid "Medium section heading"
 msgstr "Đề mục vừa"
 
-#: packages/admin/src/components/Widgets.tsx:119
-#: packages/admin/src/components/Widgets.tsx:1001
+#: packages/admin/src/components/Widgets.tsx:121
+#: packages/admin/src/components/Widgets.tsx:1072
 msgid "Menu"
 msgstr "Menu"
 
@@ -9890,11 +9904,11 @@ msgstr "Chỉnh sửa cấu trúc (schema) bộ sưu tập"
 msgid "Month"
 msgstr "Tháng"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Monthly"
 msgstr "Theo tháng"
 
-#: packages/admin/src/components/Widgets.tsx:175
+#: packages/admin/src/components/Widgets.tsx:177
 msgid "Monthly/yearly archives"
 msgstr "Lưu trữ theo tháng/năm"
 
@@ -10172,7 +10186,7 @@ msgstr "Blog tuyệt vời của tôi"
 #: packages/admin/src/components/ThemeMarketplaceBrowse.tsx:37
 #: packages/admin/src/components/users/UserDetail.tsx:143
 #: packages/admin/src/components/users/UserDetail.tsx:150
-#: packages/admin/src/components/Widgets.tsx:491
+#: packages/admin/src/components/Widgets.tsx:504
 msgid "Name"
 msgstr "Tên"
 
@@ -10784,7 +10798,7 @@ msgstr "Chưa có tài khoản nào."
 msgid "No versions yet"
 msgstr "Chưa có phiên bản nào"
 
-#: packages/admin/src/components/Widgets.tsx:580
+#: packages/admin/src/components/Widgets.tsx:593
 msgid "No widget areas yet. Create one to get started."
 msgstr "Chưa có khu vực tiện ích nào. Hãy tạo một khu vực để bắt đầu."
 
@@ -10882,7 +10896,7 @@ msgstr "Bây giờ · {time}"
 msgid "Number"
 msgstr "Số"
 
-#: packages/admin/src/components/Widgets.tsx:144
+#: packages/admin/src/components/Widgets.tsx:146
 msgid "Number of posts"
 msgstr "Số bài viết"
 
@@ -11448,7 +11462,7 @@ msgstr "Nếu chọn các mục mà mục này liên kết tới, người sửa
 msgid "picks {0}"
 msgstr "chọn {0}"
 
-#: packages/admin/src/components/Widgets.tsx:170
+#: packages/admin/src/components/Widgets.tsx:172
 msgid "Placeholder text"
 msgstr "Văn bản gợi ý"
 
@@ -12085,7 +12099,7 @@ msgstr "Hoạt động gần đây"
 msgid "Recent exports"
 msgstr "Các lần xuất gần đây"
 
-#: packages/admin/src/components/Widgets.tsx:141
+#: packages/admin/src/components/Widgets.tsx:143
 msgid "Recent Posts"
 msgstr "Bài viết gần đây"
 
@@ -12958,7 +12972,7 @@ msgstr "Đang thu hồi..."
 msgid "Rich Text"
 msgstr "Văn bản có định dạng"
 
-#: packages/admin/src/components/Widgets.tsx:114
+#: packages/admin/src/components/Widgets.tsx:116
 msgid "Rich text content"
 msgstr "Nội dung văn bản định dạng"
 
@@ -13077,7 +13091,7 @@ msgstr "Nội dung mẫu"
 #: packages/admin/src/components/Redirects.tsx:313
 #: packages/admin/src/components/SaveButton.tsx:51
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:426
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Save"
 msgstr "Lưu"
 
@@ -13195,7 +13209,7 @@ msgstr "Khi lưu, bài được tạo ở dạng nháp và chưa hiện trên tr
 #: packages/admin/src/components/settings/EmailSettings.tsx:325
 #: packages/admin/src/components/TaxonomyManager.tsx:827
 #: packages/admin/src/components/users/UserDetail.tsx:321
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Saving..."
 msgstr "Đang lưu..."
 
@@ -13338,7 +13352,7 @@ msgstr "SCSS"
 #: packages/admin/src/components/ContentTypeEditor.tsx:108
 #: packages/admin/src/components/Settings.tsx:178
 #: packages/admin/src/components/Settings.tsx:178
-#: packages/admin/src/components/Widgets.tsx:167
+#: packages/admin/src/components/Widgets.tsx:169
 msgid "Search"
 msgstr "Tìm kiếm"
 
@@ -13442,7 +13456,7 @@ msgstr "Tìm một ngôn ngữ…"
 msgid "Search for an IANA timezone (e.g., Europe/London)"
 msgstr "Tìm múi giờ IANA (ví dụ: Europe/London)"
 
-#: packages/admin/src/components/Widgets.tsx:168
+#: packages/admin/src/components/Widgets.tsx:170
 msgid "Search form"
 msgstr "Biểu mẫu tìm kiếm"
 
@@ -13663,7 +13677,7 @@ msgstr "Chọn {title}"
 msgid "Select a collection"
 msgstr "Chọn một bộ sưu tập"
 
-#: packages/admin/src/components/Widgets.tsx:1043
+#: packages/admin/src/components/Widgets.tsx:1114
 msgid "Select a component..."
 msgstr "Chọn một thành phần..."
 
@@ -13676,7 +13690,7 @@ msgstr "Chọn một loại nội dung"
 msgid "Select a location"
 msgstr "Chọn vị trí"
 
-#: packages/admin/src/components/Widgets.tsx:1006
+#: packages/admin/src/components/Widgets.tsx:1077
 msgid "Select a menu..."
 msgstr "Chọn một menu..."
 
@@ -14045,15 +14059,15 @@ msgstr "Hiển thị {label}"
 msgid "Show changes"
 msgstr "Hiện thay đổi"
 
-#: packages/admin/src/components/Widgets.tsx:162
+#: packages/admin/src/components/Widgets.tsx:164
 msgid "Show count"
 msgstr "Hiện số lượng"
 
-#: packages/admin/src/components/Widgets.tsx:146
+#: packages/admin/src/components/Widgets.tsx:148
 msgid "Show date"
 msgstr "Hiện ngày"
 
-#: packages/admin/src/components/Widgets.tsx:155
+#: packages/admin/src/components/Widgets.tsx:157
 msgid "Show hierarchy"
 msgstr "Hiện theo cấp bậc"
 
@@ -14061,7 +14075,7 @@ msgstr "Hiện theo cấp bậc"
 msgid "Show older versions"
 msgstr "Hiện các bản lưu cũ hơn"
 
-#: packages/admin/src/components/Widgets.tsx:154
+#: packages/admin/src/components/Widgets.tsx:156
 msgid "Show post count"
 msgstr "Hiện số bài viết"
 
@@ -14069,7 +14083,7 @@ msgstr "Hiện số bài viết"
 msgid "Show settings"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:145
+#: packages/admin/src/components/Widgets.tsx:147
 msgid "Show thumbnails"
 msgstr "Hiện ảnh thu nhỏ"
 
@@ -14776,7 +14790,7 @@ msgid "Tagline"
 msgstr "Dòng mô tả"
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:214
-#: packages/admin/src/components/Widgets.tsx:159
+#: packages/admin/src/components/Widgets.tsx:161
 msgid "Tags"
 msgstr "Thẻ"
 
@@ -15857,7 +15871,7 @@ msgstr "Phiên bản này không hiển thị trên trang web"
 msgid "This video can't be played."
 msgstr "Không thể phát video này."
 
-#: packages/admin/src/components/Widgets.tsx:792
+#: packages/admin/src/components/Widgets.tsx:809
 msgid "This will delete the widget area and all its widgets. This action cannot be undone."
 msgstr "Thao tác này sẽ xoá khu vực tiện ích và mọi tiện ích trong đó. Không thể hoàn tác."
 
@@ -15913,7 +15927,7 @@ msgstr "Múi giờ"
 #: packages/admin/src/components/ContentList.tsx:970
 #: packages/admin/src/components/SectionEditor.tsx:254
 #: packages/admin/src/components/Sections.tsx:258
-#: packages/admin/src/components/Widgets.tsx:978
+#: packages/admin/src/components/Widgets.tsx:1049
 msgid "Title"
 msgstr "Tiêu đề"
 
@@ -16364,6 +16378,7 @@ msgstr "Chưa lưu"
 
 #: packages/admin/src/components/ContentEditor.tsx:3270
 #: packages/admin/src/components/ContentEditor.tsx:3279
+#: packages/admin/src/components/Widgets.tsx:919
 msgid "Unsaved changes"
 msgstr "Thay đổi chưa lưu"
 
@@ -16401,9 +16416,9 @@ msgstr "Không có tiêu đề"
 msgid "Untitled file"
 msgstr "Tệp chưa đặt tên"
 
-#: packages/admin/src/components/Widgets.tsx:613
-#: packages/admin/src/components/Widgets.tsx:881
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:627
+#: packages/admin/src/components/Widgets.tsx:917
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "Untitled Widget"
 msgstr "Tiện ích chưa đặt tên"
 
@@ -16652,7 +16667,7 @@ msgstr "URL & ngôn ngữ"
 msgid "URL Pattern"
 msgstr "Cấu trúc URL"
 
-#: packages/admin/src/components/Widgets.tsx:147
+#: packages/admin/src/components/Widgets.tsx:149
 msgid "URL template (e.g. /blog/:slug)"
 msgstr "Mẫu URL (VD: /blog/:slug)"
 
@@ -16750,7 +16765,7 @@ msgstr "Dùng chữ thường, số và dấu gạch ngang, bắt đầu bằng 
 #: packages/admin/src/components/BylineFormDialog.tsx:422
 #: packages/admin/src/components/MenuList.tsx:44
 #: packages/admin/src/components/Sections.tsx:100
-#: packages/admin/src/components/Widgets.tsx:198
+#: packages/admin/src/components/Widgets.tsx:200
 msgid "Use lowercase letters, numbers, and hyphens."
 msgstr "Dùng chữ thường, số và dấu gạch ngang."
 
@@ -17242,20 +17257,20 @@ msgstr "Rộng"
 msgid "Wider"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:874
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:902
+#: packages/admin/src/components/Widgets.tsx:926
 msgid "widget"
 msgstr "tiện ích"
 
-#: packages/admin/src/components/Widgets.tsx:283
+#: packages/admin/src/components/Widgets.tsx:295
 msgid "Widget added"
 msgstr "Đã thêm tiện ích"
 
-#: packages/admin/src/components/Widgets.tsx:264
+#: packages/admin/src/components/Widgets.tsx:276
 msgid "Widget area created"
 msgstr "Đã tạo khu vực tiện ích"
 
-#: packages/admin/src/components/Widgets.tsx:722
+#: packages/admin/src/components/Widgets.tsx:738
 msgid "Widget area deleted"
 msgstr "Đã xoá khu vực tiện ích"
 
@@ -17263,15 +17278,15 @@ msgstr "Đã xoá khu vực tiện ích"
 msgid "Widget areas"
 msgstr "Khu vực tiện ích"
 
-#: packages/admin/src/components/Widgets.tsx:844
+#: packages/admin/src/components/Widgets.tsx:872
 msgid "Widget deleted"
 msgstr "Đã xoá tiện ích"
 
-#: packages/admin/src/components/Widgets.tsx:981
+#: packages/admin/src/components/Widgets.tsx:1052
 msgid "Widget title"
 msgstr "Tiêu đề tiện ích"
 
-#: packages/admin/src/components/Widgets.tsx:852
+#: packages/admin/src/components/Widgets.tsx:880
 msgid "Widget updated"
 msgstr "Đã cập nhật tiện ích"
 
@@ -17280,7 +17295,7 @@ msgstr "Đã cập nhật tiện ích"
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
 #: packages/admin/src/components/Sidebar.tsx:536
-#: packages/admin/src/components/Widgets.tsx:456
+#: packages/admin/src/components/Widgets.tsx:469
 #: packages/admin/src/components/WordPressImport.tsx:1209
 #: packages/admin/src/router.tsx:3551
 msgid "Widgets"
@@ -17356,7 +17371,7 @@ msgstr "Viết HTML…"
 msgid "Write JavaScript…"
 msgstr "Viết JavaScript…"
 
-#: packages/admin/src/components/Widgets.tsx:991
+#: packages/admin/src/components/Widgets.tsx:1062
 msgid "Write widget content..."
 msgstr "Viết nội dung tiện ích..."
 
@@ -17380,7 +17395,7 @@ msgstr "xxxx xxxx xxxx xxxx xxxx xxxx"
 msgid "YAML"
 msgstr "YAML"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Yearly"
 msgstr "Theo năm"
 

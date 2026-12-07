@@ -162,7 +162,7 @@ msgid "\"{0}\" will be removed from this menu. This action cannot be undone."
 msgstr ""
 
 #. placeholder {0}: widget.title || t`Untitled Widget`
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "\"{0}\" will be removed from this widget area. This action cannot be undone."
 msgstr ""
 
@@ -1411,7 +1411,7 @@ msgstr "فشلت خطوة وستُعاد المحاولة ({0})."
 msgid "A value does not fit this site’s database"
 msgstr "قيمة لا تتلاءم مع قاعدة بيانات هذا الموقع"
 
-#: packages/admin/src/components/Widgets.tsx:479
+#: packages/admin/src/components/Widgets.tsx:492
 msgid "A widget area is a place in your theme, such as a sidebar, that holds widgets."
 msgstr ""
 
@@ -1818,7 +1818,7 @@ msgstr "إضافة مصطلح"
 msgid "Add to posts"
 msgstr "إضافة إلى المقالات"
 
-#: packages/admin/src/components/Widgets.tsx:472
+#: packages/admin/src/components/Widgets.tsx:485
 msgid "Add Widget Area"
 msgstr "إضافة منطقة عناصر الواجهة"
 
@@ -2293,7 +2293,7 @@ msgstr ""
 msgid "Another user already uses this email address. Enter a different one."
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:307
+#: packages/admin/src/components/Widgets.tsx:319
 msgid "Another widget area already uses this name. Enter a different one."
 msgstr ""
 
@@ -2318,7 +2318,7 @@ msgstr ""
 msgid "API Tokens"
 msgstr "رموز API"
 
-#: packages/admin/src/components/Widgets.tsx:513
+#: packages/admin/src/components/Widgets.tsx:526
 msgid "Appears on posts and pages"
 msgstr "يظهر في المنشورات والصفحات"
 
@@ -2394,7 +2394,7 @@ msgid "Archived"
 msgstr "مؤرشف"
 
 #: packages/admin/src/components/AllowedTypesEditor.tsx:97
-#: packages/admin/src/components/Widgets.tsx:174
+#: packages/admin/src/components/Widgets.tsx:176
 msgid "Archives"
 msgstr "الأرشيف"
 
@@ -2601,7 +2601,7 @@ msgstr "متاح في {0}"
 msgid "Available Providers"
 msgstr "المزودون المتاحون"
 
-#: packages/admin/src/components/Widgets.tsx:542
+#: packages/admin/src/components/Widgets.tsx:555
 msgid "Available Widgets"
 msgstr "عناصر الواجهة المتاحة"
 
@@ -2990,7 +2990,7 @@ msgstr ""
 #: packages/admin/src/components/TaxonomyManager.tsx:825
 #: packages/admin/src/components/TaxonomyManager.tsx:1021
 #: packages/admin/src/components/users/InviteUserModal.tsx:232
-#: packages/admin/src/components/Widgets.tsx:524
+#: packages/admin/src/components/Widgets.tsx:537
 #: packages/admin/src/components/WordPressImport.tsx:1967
 #: packages/admin/src/locales/KumoTranslationsProvider.tsx:14
 msgid "Cancel"
@@ -3061,7 +3061,7 @@ msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "يجري تجهيز الالتقاط. أبقِ التعديل متوقفًا مؤقتًا حتى يكتمل الإعداد."
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:205
-#: packages/admin/src/components/Widgets.tsx:151
+#: packages/admin/src/components/Widgets.tsx:153
 msgid "Categories"
 msgstr "الفئات"
 
@@ -3630,6 +3630,10 @@ msgstr ""
 msgid "Collapse details"
 msgstr "طي التفاصيل"
 
+#: packages/admin/src/components/Widgets.tsx:951
+msgid "Collapsing this widget will discard your unsaved changes."
+msgstr ""
+
 #: packages/admin/src/components/users/InviteUserModal.tsx:187
 msgid "colleague@example.com"
 msgstr "colleague@example.com"
@@ -3772,7 +3776,7 @@ msgstr "مكتمل"
 msgid "Complete signup"
 msgstr "إكمال التسجيل"
 
-#: packages/admin/src/components/Widgets.tsx:1018
+#: packages/admin/src/components/Widgets.tsx:1089
 msgid "Component"
 msgstr "مكوّن"
 
@@ -3860,12 +3864,12 @@ msgstr "المحتوى"
 #: packages/admin/src/components/Dashboard.tsx:499
 #: packages/admin/src/components/SectionEditor.tsx:197
 #: packages/admin/src/components/Sidebar.tsx:459
-#: packages/admin/src/components/Widgets.tsx:986
+#: packages/admin/src/components/Widgets.tsx:1057
 #: packages/admin/src/router.tsx:622
 msgid "Content"
 msgstr "محتوى"
 
-#: packages/admin/src/components/Widgets.tsx:113
+#: packages/admin/src/components/Widgets.tsx:115
 msgid "Content Block"
 msgstr "كتلة محتوى"
 
@@ -4280,7 +4284,7 @@ msgstr "العدد"
 #: packages/admin/src/components/MenuList.tsx:244
 #: packages/admin/src/components/Redirects.tsx:314
 #: packages/admin/src/components/TaxonomyManager.tsx:827
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Create"
 msgstr "إنشاء"
 
@@ -4437,7 +4441,7 @@ msgstr "إنشاء مصطلحات التصنيف وتغيير تصنيفات ا�
 msgid "Create Token"
 msgstr "إنشاء رمز"
 
-#: packages/admin/src/components/Widgets.tsx:477
+#: packages/admin/src/components/Widgets.tsx:490
 msgid "Create Widget Area"
 msgstr "إنشاء منطقة عناصر الواجهة"
 
@@ -4527,7 +4531,7 @@ msgstr "جارٍ إنشاء نسخة مقصوصة..."
 #: packages/admin/src/components/Sections.tsx:306
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:561
 #: packages/admin/src/components/TaxonomyManager.tsx:1023
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Creating..."
 msgstr "جاري الإنشاء..."
 
@@ -4751,8 +4755,8 @@ msgstr "مُعرَّف في الكود"
 #: packages/admin/src/components/TaxonomyManager.tsx:448
 #: packages/admin/src/components/TaxonomyManager.tsx:1414
 #: packages/admin/src/components/TaxonomyManager.tsx:1430
-#: packages/admin/src/components/Widgets.tsx:793
-#: packages/admin/src/components/Widgets.tsx:915
+#: packages/admin/src/components/Widgets.tsx:810
+#: packages/admin/src/components/Widgets.tsx:971
 #: packages/admin/src/routes/byline-schema.tsx:359
 #: packages/admin/src/routes/byline-schema.tsx:454
 msgid "Delete"
@@ -4778,7 +4782,7 @@ msgstr "حذف “{0}”؟"
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:343
 #: packages/admin/src/components/settings/BackupSettings.tsx:329
 #: packages/admin/src/components/TaxonomyManager.tsx:445
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:926
 #: packages/admin/src/routes/byline-schema.tsx:451
 msgid "Delete {0}"
 msgstr "حذف {0}"
@@ -4794,7 +4798,7 @@ msgid "Delete {0} menu"
 msgstr "حذف قائمة {0}"
 
 #. placeholder {0}: area.label
-#: packages/admin/src/components/Widgets.tsx:741
+#: packages/admin/src/components/Widgets.tsx:757
 msgid "Delete {0} widget area"
 msgstr "حذف منطقة عناصر الواجهة {0}"
 
@@ -4943,11 +4947,11 @@ msgstr "حذف التصنيف"
 msgid "Delete video"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:791
+#: packages/admin/src/components/Widgets.tsx:808
 msgid "Delete Widget Area?"
 msgstr "حذف منطقة عناصر الواجهة؟"
 
-#: packages/admin/src/components/Widgets.tsx:913
+#: packages/admin/src/components/Widgets.tsx:969
 msgid "Delete widget?"
 msgstr ""
 
@@ -4988,8 +4992,8 @@ msgstr "سيؤدي حذف \"{0}\" أيضًا إلى إزالة {1, plural, one {
 #: packages/admin/src/components/settings/BackupSettings.tsx:370
 #: packages/admin/src/components/TaxonomyManager.tsx:1415
 #: packages/admin/src/components/TaxonomyManager.tsx:1431
-#: packages/admin/src/components/Widgets.tsx:794
-#: packages/admin/src/components/Widgets.tsx:916
+#: packages/admin/src/components/Widgets.tsx:811
+#: packages/admin/src/components/Widgets.tsx:972
 #: packages/admin/src/routes/bylines.tsx:540
 msgid "Deleting..."
 msgstr "جاري الحذف..."
@@ -5065,7 +5069,7 @@ msgstr "قم بوصف الغرض من هذا القسم..."
 #: packages/admin/src/components/RegistryPluginDetail.tsx:909
 #: packages/admin/src/components/SectionEditor.tsx:278
 #: packages/admin/src/components/Sections.tsx:289
-#: packages/admin/src/components/Widgets.tsx:511
+#: packages/admin/src/components/Widgets.tsx:524
 msgid "Description"
 msgstr "الوصف"
 
@@ -5174,6 +5178,8 @@ msgid "Disallow AI training"
 msgstr ""
 
 #: packages/admin/src/components/MediaDetailPanel.tsx:1886
+#: packages/admin/src/components/Widgets.tsx:952
+#: packages/admin/src/components/Widgets.tsx:954
 msgid "Discard"
 msgstr "تجاهل"
 
@@ -5189,6 +5195,10 @@ msgstr "تجاهل التغييرات؟"
 #: packages/admin/src/components/ContentSettingsPanel.tsx:348
 msgid "Discard draft changes?"
 msgstr "التخلي عن تغييرات المسودة؟"
+
+#: packages/admin/src/components/Widgets.tsx:950
+msgid "Discard widget changes?"
+msgstr ""
 
 #: packages/admin/src/components/ContentSettingsPanel.tsx:351
 #: packages/admin/src/components/MediaDetailPanel.tsx:1887
@@ -5223,15 +5233,15 @@ msgstr "إخفاء خطأ القسم"
 msgid "Dismiss table paste error"
 msgstr "إخفاء خطأ لصق الجدول"
 
-#: packages/admin/src/components/Widgets.tsx:142
+#: packages/admin/src/components/Widgets.tsx:144
 msgid "Display a list of recent posts"
 msgstr "عرض قائمة بأحدث المقالات"
 
-#: packages/admin/src/components/Widgets.tsx:120
+#: packages/admin/src/components/Widgets.tsx:122
 msgid "Display a navigation menu"
 msgstr "عرض قائمة تنقل"
 
-#: packages/admin/src/components/Widgets.tsx:152
+#: packages/admin/src/components/Widgets.tsx:154
 msgid "Display category list"
 msgstr "عرض قائمة التصنيفات"
 
@@ -5248,7 +5258,7 @@ msgstr "حجم العرض"
 msgid "Display Size"
 msgstr "حجم العرض"
 
-#: packages/admin/src/components/Widgets.tsx:160
+#: packages/admin/src/components/Widgets.tsx:162
 msgid "Display tag cloud"
 msgstr "عرض سحابة الوسوم"
 
@@ -5424,7 +5434,7 @@ msgstr "اسحب الملفات وأفلتها هنا"
 msgid "Drag and drop or click to browse (.xml)"
 msgstr "اسحب وأفلت أو اضغط للتصفح (.xml)"
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drag here to add"
 msgstr "اسحب هنا للإضافة"
 
@@ -5435,15 +5445,15 @@ msgstr "اسحب لإعادة الترتيب"
 #. placeholder {0}: field.label
 #. placeholder {0}: widget.title ?? t`widget`
 #: packages/admin/src/components/ContentTypeEditor.tsx:967
-#: packages/admin/src/components/Widgets.tsx:874
+#: packages/admin/src/components/Widgets.tsx:902
 msgid "Drag to reorder {0}"
 msgstr "اسحب لإعادة ترتيب {0}"
 
-#: packages/admin/src/components/Widgets.tsx:781
+#: packages/admin/src/components/Widgets.tsx:798
 msgid "Drag widgets here to add them"
 msgstr "اسحب عناصر الواجهة هنا لإضافتها"
 
-#: packages/admin/src/components/Widgets.tsx:543
+#: packages/admin/src/components/Widgets.tsx:556
 msgid "Drag widgets into an area to add them"
 msgstr "اسحب عناصر الواجهة إلى منطقة لإضافتها"
 
@@ -5467,7 +5477,7 @@ msgstr "أفلت الملفات لرفعها"
 msgid "Drop one image at a time."
 msgstr "أفلت صورة واحدة في كل مرة."
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drop to add widget"
 msgstr "أسقط هنا لإضافة عنصر واجهة"
 
@@ -6070,7 +6080,7 @@ msgstr ""
 #: packages/admin/src/components/MenuEditor.tsx:254
 #: packages/admin/src/components/MenuList.tsx:40
 #: packages/admin/src/components/TaxonomyManager.tsx:119
-#: packages/admin/src/components/Widgets.tsx:200
+#: packages/admin/src/components/Widgets.tsx:202
 msgid "Enter a label."
 msgstr ""
 
@@ -6083,7 +6093,7 @@ msgstr ""
 #: packages/admin/src/components/RelationForm.tsx:194
 #: packages/admin/src/components/TaxonomyManager.tsx:104
 #: packages/admin/src/components/TaxonomyManager.tsx:124
-#: packages/admin/src/components/Widgets.tsx:196
+#: packages/admin/src/components/Widgets.tsx:198
 msgid "Enter a name."
 msgstr ""
 
@@ -6260,11 +6270,11 @@ msgstr "إدخال على الجانب الرابط"
 msgid "Error"
 msgstr "خطأ"
 
-#: packages/admin/src/components/Widgets.tsx:287
+#: packages/admin/src/components/Widgets.tsx:299
 msgid "Error adding widget"
 msgstr "خطأ أثناء إضافة عنصر الواجهة"
 
-#: packages/admin/src/components/Widgets.tsx:365
+#: packages/admin/src/components/Widgets.tsx:377
 msgid "Error reordering widgets"
 msgstr "خطأ أثناء إعادة ترتيب عناصر الواجهة"
 
@@ -6272,7 +6282,7 @@ msgstr "خطأ أثناء إعادة ترتيب عناصر الواجهة"
 msgid "Error saving section"
 msgstr "خطأ في حفظ القسم"
 
-#: packages/admin/src/components/Widgets.tsx:856
+#: packages/admin/src/components/Widgets.tsx:884
 msgid "Error updating widget"
 msgstr "خطأ أثناء تحديث عنصر الواجهة"
 
@@ -7953,7 +7963,7 @@ msgstr "المجموعة"
 msgid "Group (optional)"
 msgstr "المجموعة (اختياري)"
 
-#: packages/admin/src/components/Widgets.tsx:178
+#: packages/admin/src/components/Widgets.tsx:180
 msgid "Group by"
 msgstr "التجميع حسب"
 
@@ -8872,6 +8882,10 @@ msgstr "JSX"
 msgid "Keep aspect ratio"
 msgstr "الحفاظ على نسبة العرض إلى الارتفاع"
 
+#: packages/admin/src/components/Widgets.tsx:953
+msgid "Keep editing"
+msgstr ""
+
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:316
 msgid "Keep editing paused and deploy a compatible EmDash version before continuing."
 msgstr "أبقِ التعديل متوقفًا مؤقتًا وانشر إصدارًا متوافقًا من EmDash قبل المتابعة."
@@ -8940,7 +8954,7 @@ msgstr "Kotlin"
 #: packages/admin/src/components/MenuList.tsx:203
 #: packages/admin/src/components/MenuList.tsx:206
 #: packages/admin/src/components/TaxonomyManager.tsx:962
-#: packages/admin/src/components/Widgets.tsx:501
+#: packages/admin/src/components/Widgets.tsx:514
 #: packages/admin/src/routes/byline-schema.tsx:224
 msgid "Label"
 msgstr "التسمية"
@@ -9072,7 +9086,7 @@ msgstr "المكتبة"
 msgid "License"
 msgstr "الترخيص"
 
-#: packages/admin/src/components/Widgets.tsx:181
+#: packages/admin/src/components/Widgets.tsx:183
 msgid "Limit"
 msgstr "الحد"
 
@@ -9366,7 +9380,7 @@ msgstr "جارٍ تحميل خطة الاستيراد…"
 msgid "Loading usage"
 msgstr "جارٍ تحميل الاستخدامات"
 
-#: packages/admin/src/components/Widgets.tsx:440
+#: packages/admin/src/components/Widgets.tsx:452
 msgid "Loading widgets..."
 msgstr "جارٍ تحميل عناصر الواجهة..."
 
@@ -9490,7 +9504,7 @@ msgstr "Lua"
 msgid "Main library"
 msgstr "المكتبة الرئيسية"
 
-#: packages/admin/src/components/Widgets.tsx:504
+#: packages/admin/src/components/Widgets.tsx:517
 msgid "Main Sidebar"
 msgstr "الشريط الجانبي الرئيسي"
 
@@ -9508,7 +9522,7 @@ msgstr "إدارة {0} لـ {1}"
 msgid "Manage bylines in {entryLocale}"
 msgstr "إدارة الكُتّاب في {entryLocale}"
 
-#: packages/admin/src/components/Widgets.tsx:458
+#: packages/admin/src/components/Widgets.tsx:471
 msgid "Manage content widgets in your widget areas"
 msgstr "إدارة عناصر واجهة المحتوى في مناطق الواجهة"
 
@@ -9620,7 +9634,7 @@ msgstr "الحد الأقصى"
 msgid "Maximum blocks"
 msgstr "الحد الأقصى للكتل"
 
-#: packages/admin/src/components/Widgets.tsx:163
+#: packages/admin/src/components/Widgets.tsx:165
 msgid "Maximum tags"
 msgstr "الحد الأقصى للوسوم"
 
@@ -9740,8 +9754,8 @@ msgstr ""
 msgid "Medium section heading"
 msgstr "عنوان قسم متوسط"
 
-#: packages/admin/src/components/Widgets.tsx:119
-#: packages/admin/src/components/Widgets.tsx:1001
+#: packages/admin/src/components/Widgets.tsx:121
+#: packages/admin/src/components/Widgets.tsx:1072
 msgid "Menu"
 msgstr "قائمة"
 
@@ -9890,11 +9904,11 @@ msgstr "تغيير مخططات المجموعات"
 msgid "Month"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Monthly"
 msgstr "شهري"
 
-#: packages/admin/src/components/Widgets.tsx:175
+#: packages/admin/src/components/Widgets.tsx:177
 msgid "Monthly/yearly archives"
 msgstr "الأرشيفات الشهرية/السنوية"
 
@@ -10172,7 +10186,7 @@ msgstr "مدونتي الرائعة"
 #: packages/admin/src/components/ThemeMarketplaceBrowse.tsx:37
 #: packages/admin/src/components/users/UserDetail.tsx:143
 #: packages/admin/src/components/users/UserDetail.tsx:150
-#: packages/admin/src/components/Widgets.tsx:491
+#: packages/admin/src/components/Widgets.tsx:504
 msgid "Name"
 msgstr "الاسم"
 
@@ -10784,7 +10798,7 @@ msgstr "لا يوجد مستخدمون بعد."
 msgid "No versions yet"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:580
+#: packages/admin/src/components/Widgets.tsx:593
 msgid "No widget areas yet. Create one to get started."
 msgstr "لا توجد مناطق عناصر واجهة بعد. أنشئ واحدة للبدء."
 
@@ -10882,7 +10896,7 @@ msgstr ""
 msgid "Number"
 msgstr "عدد"
 
-#: packages/admin/src/components/Widgets.tsx:144
+#: packages/admin/src/components/Widgets.tsx:146
 msgid "Number of posts"
 msgstr "عدد المقالات"
 
@@ -11448,7 +11462,7 @@ msgstr "يتيح اختيار الإدخالات التي يرتبط بها هذ
 msgid "picks {0}"
 msgstr "يختار {0}"
 
-#: packages/admin/src/components/Widgets.tsx:170
+#: packages/admin/src/components/Widgets.tsx:172
 msgid "Placeholder text"
 msgstr "نص العنصر النائب"
 
@@ -12085,7 +12099,7 @@ msgstr "النشاط الأخير"
 msgid "Recent exports"
 msgstr "عمليات التصدير الأخيرة"
 
-#: packages/admin/src/components/Widgets.tsx:141
+#: packages/admin/src/components/Widgets.tsx:143
 msgid "Recent Posts"
 msgstr "أحدث المقالات"
 
@@ -12958,7 +12972,7 @@ msgstr "جاري الإبطال..."
 msgid "Rich Text"
 msgstr "نص منسق"
 
-#: packages/admin/src/components/Widgets.tsx:114
+#: packages/admin/src/components/Widgets.tsx:116
 msgid "Rich text content"
 msgstr "محتوى نصي منسق"
 
@@ -13077,7 +13091,7 @@ msgstr "محتوى نموذجي"
 #: packages/admin/src/components/Redirects.tsx:313
 #: packages/admin/src/components/SaveButton.tsx:51
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:426
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Save"
 msgstr "حفظ"
 
@@ -13195,7 +13209,7 @@ msgstr ""
 #: packages/admin/src/components/settings/EmailSettings.tsx:325
 #: packages/admin/src/components/TaxonomyManager.tsx:827
 #: packages/admin/src/components/users/UserDetail.tsx:321
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Saving..."
 msgstr "جاري الحفظ..."
 
@@ -13338,7 +13352,7 @@ msgstr "SCSS"
 #: packages/admin/src/components/ContentTypeEditor.tsx:108
 #: packages/admin/src/components/Settings.tsx:178
 #: packages/admin/src/components/Settings.tsx:178
-#: packages/admin/src/components/Widgets.tsx:167
+#: packages/admin/src/components/Widgets.tsx:169
 msgid "Search"
 msgstr "بحث"
 
@@ -13442,7 +13456,7 @@ msgstr "البحث عن لغة…"
 msgid "Search for an IANA timezone (e.g., Europe/London)"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:168
+#: packages/admin/src/components/Widgets.tsx:170
 msgid "Search form"
 msgstr "نموذج البحث"
 
@@ -13663,7 +13677,7 @@ msgstr "تحديد {title}"
 msgid "Select a collection"
 msgstr "اختر مجموعة"
 
-#: packages/admin/src/components/Widgets.tsx:1043
+#: packages/admin/src/components/Widgets.tsx:1114
 msgid "Select a component..."
 msgstr "اختر مكوّنًا..."
 
@@ -13676,7 +13690,7 @@ msgstr "اختر نوع محتوى"
 msgid "Select a location"
 msgstr "اختر موقعًا"
 
-#: packages/admin/src/components/Widgets.tsx:1006
+#: packages/admin/src/components/Widgets.tsx:1077
 msgid "Select a menu..."
 msgstr "اختر قائمة..."
 
@@ -14045,15 +14059,15 @@ msgstr ""
 msgid "Show changes"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:162
+#: packages/admin/src/components/Widgets.tsx:164
 msgid "Show count"
 msgstr "عرض العدد"
 
-#: packages/admin/src/components/Widgets.tsx:146
+#: packages/admin/src/components/Widgets.tsx:148
 msgid "Show date"
 msgstr "عرض التاريخ"
 
-#: packages/admin/src/components/Widgets.tsx:155
+#: packages/admin/src/components/Widgets.tsx:157
 msgid "Show hierarchy"
 msgstr "عرض التسلسل الهرمي"
 
@@ -14061,7 +14075,7 @@ msgstr "عرض التسلسل الهرمي"
 msgid "Show older versions"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:154
+#: packages/admin/src/components/Widgets.tsx:156
 msgid "Show post count"
 msgstr "عرض عدد المقالات"
 
@@ -14069,7 +14083,7 @@ msgstr "عرض عدد المقالات"
 msgid "Show settings"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:145
+#: packages/admin/src/components/Widgets.tsx:147
 msgid "Show thumbnails"
 msgstr "عرض الصور المصغرة"
 
@@ -14776,7 +14790,7 @@ msgid "Tagline"
 msgstr "الشعار"
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:214
-#: packages/admin/src/components/Widgets.tsx:159
+#: packages/admin/src/components/Widgets.tsx:161
 msgid "Tags"
 msgstr "الوسوم"
 
@@ -15857,7 +15871,7 @@ msgstr "هذه النسخة غير ظاهرة على الموقع"
 msgid "This video can't be played."
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:792
+#: packages/admin/src/components/Widgets.tsx:809
 msgid "This will delete the widget area and all its widgets. This action cannot be undone."
 msgstr "سيُحذف هذا منطقة عناصر الواجهة وجميع عناصرها. لا يمكن التراجع عن هذا الإجراء."
 
@@ -15913,7 +15927,7 @@ msgstr "المنطقة الزمنية"
 #: packages/admin/src/components/ContentList.tsx:970
 #: packages/admin/src/components/SectionEditor.tsx:254
 #: packages/admin/src/components/Sections.tsx:258
-#: packages/admin/src/components/Widgets.tsx:978
+#: packages/admin/src/components/Widgets.tsx:1049
 msgid "Title"
 msgstr "العنوان"
 
@@ -16364,6 +16378,7 @@ msgstr ""
 
 #: packages/admin/src/components/ContentEditor.tsx:3270
 #: packages/admin/src/components/ContentEditor.tsx:3279
+#: packages/admin/src/components/Widgets.tsx:919
 msgid "Unsaved changes"
 msgstr ""
 
@@ -16401,9 +16416,9 @@ msgstr "بدون عنوان"
 msgid "Untitled file"
 msgstr "ملف بلا عنوان"
 
-#: packages/admin/src/components/Widgets.tsx:613
-#: packages/admin/src/components/Widgets.tsx:881
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:627
+#: packages/admin/src/components/Widgets.tsx:917
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "Untitled Widget"
 msgstr "عنصر واجهة بلا عنوان"
 
@@ -16652,7 +16667,7 @@ msgstr "عنوان URL واللغة"
 msgid "URL Pattern"
 msgstr "نمط الرابط"
 
-#: packages/admin/src/components/Widgets.tsx:147
+#: packages/admin/src/components/Widgets.tsx:149
 msgid "URL template (e.g. /blog/:slug)"
 msgstr ""
 
@@ -16750,7 +16765,7 @@ msgstr "استخدم أحرفًا إنجليزية صغيرة وأرقامًا �
 #: packages/admin/src/components/BylineFormDialog.tsx:422
 #: packages/admin/src/components/MenuList.tsx:44
 #: packages/admin/src/components/Sections.tsx:100
-#: packages/admin/src/components/Widgets.tsx:198
+#: packages/admin/src/components/Widgets.tsx:200
 msgid "Use lowercase letters, numbers, and hyphens."
 msgstr ""
 
@@ -17242,20 +17257,20 @@ msgstr "عريض"
 msgid "Wider"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:874
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:902
+#: packages/admin/src/components/Widgets.tsx:926
 msgid "widget"
 msgstr "عنصر واجهة"
 
-#: packages/admin/src/components/Widgets.tsx:283
+#: packages/admin/src/components/Widgets.tsx:295
 msgid "Widget added"
 msgstr "تمت إضافة عنصر الواجهة"
 
-#: packages/admin/src/components/Widgets.tsx:264
+#: packages/admin/src/components/Widgets.tsx:276
 msgid "Widget area created"
 msgstr "تم إنشاء منطقة عناصر الواجهة"
 
-#: packages/admin/src/components/Widgets.tsx:722
+#: packages/admin/src/components/Widgets.tsx:738
 msgid "Widget area deleted"
 msgstr "تم حذف منطقة عناصر الواجهة"
 
@@ -17263,15 +17278,15 @@ msgstr "تم حذف منطقة عناصر الواجهة"
 msgid "Widget areas"
 msgstr "مناطق عناصر واجهة المستخدم"
 
-#: packages/admin/src/components/Widgets.tsx:844
+#: packages/admin/src/components/Widgets.tsx:872
 msgid "Widget deleted"
 msgstr "تم حذف عنصر الواجهة"
 
-#: packages/admin/src/components/Widgets.tsx:981
+#: packages/admin/src/components/Widgets.tsx:1052
 msgid "Widget title"
 msgstr "عنوان عنصر الواجهة"
 
-#: packages/admin/src/components/Widgets.tsx:852
+#: packages/admin/src/components/Widgets.tsx:880
 msgid "Widget updated"
 msgstr "تم تحديث عنصر الواجهة"
 
@@ -17280,7 +17295,7 @@ msgstr "تم تحديث عنصر الواجهة"
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
 #: packages/admin/src/components/Sidebar.tsx:536
-#: packages/admin/src/components/Widgets.tsx:456
+#: packages/admin/src/components/Widgets.tsx:469
 #: packages/admin/src/components/WordPressImport.tsx:1209
 #: packages/admin/src/router.tsx:3551
 msgid "Widgets"
@@ -17356,7 +17371,7 @@ msgstr ""
 msgid "Write JavaScript…"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:991
+#: packages/admin/src/components/Widgets.tsx:1062
 msgid "Write widget content..."
 msgstr "اكتب محتوى عنصر الواجهة..."
 
@@ -17380,7 +17395,7 @@ msgstr "xxxx xxxx xxxx xxxx xxxx xxxx"
 msgid "YAML"
 msgstr "YAML"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Yearly"
 msgstr "سنوي"
 

@@ -162,7 +162,7 @@ msgid "\"{0}\" will be removed from this menu. This action cannot be undone."
 msgstr "將從這個選單移除「{0}」。這個操作無法復原。"
 
 #. placeholder {0}: widget.title || t`Untitled Widget`
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "\"{0}\" will be removed from this widget area. This action cannot be undone."
 msgstr "將從這個小工具區域移除「{0}」。這個操作無法復原。"
 
@@ -1411,7 +1411,7 @@ msgstr "有步驟失敗，將重試 ({0})。"
 msgid "A value does not fit this site’s database"
 msgstr "有值超出這個網站資料庫可接受的範圍"
 
-#: packages/admin/src/components/Widgets.tsx:479
+#: packages/admin/src/components/Widgets.tsx:492
 msgid "A widget area is a place in your theme, such as a sidebar, that holds widgets."
 msgstr "小工具區域是佈景主題中用來放置小工具的位置，例如側邊欄。"
 
@@ -1818,7 +1818,7 @@ msgstr "新增分類項目"
 msgid "Add to posts"
 msgstr "加入文章"
 
-#: packages/admin/src/components/Widgets.tsx:472
+#: packages/admin/src/components/Widgets.tsx:485
 msgid "Add Widget Area"
 msgstr "新增小工具區域"
 
@@ -2293,7 +2293,7 @@ msgstr "另一個分類項目已使用這個代稱。請輸入其他代稱。"
 msgid "Another user already uses this email address. Enter a different one."
 msgstr "另一位使用者已使用這個電子郵件地址。請輸入其他地址。"
 
-#: packages/admin/src/components/Widgets.tsx:307
+#: packages/admin/src/components/Widgets.tsx:319
 msgid "Another widget area already uses this name. Enter a different one."
 msgstr "另一個小工具區域已使用這個名稱。請輸入其他名稱。"
 
@@ -2318,7 +2318,7 @@ msgstr "還原期間，在受影響欄位中輸入的所有內容都會遺失。
 msgid "API Tokens"
 msgstr "API 權杖"
 
-#: packages/admin/src/components/Widgets.tsx:513
+#: packages/admin/src/components/Widgets.tsx:526
 msgid "Appears on posts and pages"
 msgstr "顯示於文章及頁面"
 
@@ -2394,7 +2394,7 @@ msgid "Archived"
 msgstr "已封存"
 
 #: packages/admin/src/components/AllowedTypesEditor.tsx:97
-#: packages/admin/src/components/Widgets.tsx:174
+#: packages/admin/src/components/Widgets.tsx:176
 msgid "Archives"
 msgstr "彙整"
 
@@ -2601,7 +2601,7 @@ msgstr "有 {0} 版本"
 msgid "Available Providers"
 msgstr "可用的服務提供者"
 
-#: packages/admin/src/components/Widgets.tsx:542
+#: packages/admin/src/components/Widgets.tsx:555
 msgid "Available Widgets"
 msgstr "可用的小工具"
 
@@ -2990,7 +2990,7 @@ msgstr "無法連線至 EmDash"
 #: packages/admin/src/components/TaxonomyManager.tsx:825
 #: packages/admin/src/components/TaxonomyManager.tsx:1021
 #: packages/admin/src/components/users/InviteUserModal.tsx:232
-#: packages/admin/src/components/Widgets.tsx:524
+#: packages/admin/src/components/Widgets.tsx:537
 #: packages/admin/src/components/WordPressImport.tsx:1967
 #: packages/admin/src/locales/KumoTranslationsProvider.tsx:14
 msgid "Cancel"
@@ -3061,7 +3061,7 @@ msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "正在準備記錄變更。請保持暫停編輯，直到設定完成。"
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:205
-#: packages/admin/src/components/Widgets.tsx:151
+#: packages/admin/src/components/Widgets.tsx:153
 msgid "Categories"
 msgstr "分類"
 
@@ -3630,6 +3630,10 @@ msgstr "全部收合"
 msgid "Collapse details"
 msgstr "收合詳細資料"
 
+#: packages/admin/src/components/Widgets.tsx:951
+msgid "Collapsing this widget will discard your unsaved changes."
+msgstr ""
+
 #: packages/admin/src/components/users/InviteUserModal.tsx:187
 msgid "colleague@example.com"
 msgstr "colleague@example.com"
@@ -3772,7 +3776,7 @@ msgstr "已完成"
 msgid "Complete signup"
 msgstr "完成註冊"
 
-#: packages/admin/src/components/Widgets.tsx:1018
+#: packages/admin/src/components/Widgets.tsx:1089
 msgid "Component"
 msgstr "元件"
 
@@ -3860,12 +3864,12 @@ msgstr "內容"
 #: packages/admin/src/components/Dashboard.tsx:499
 #: packages/admin/src/components/SectionEditor.tsx:197
 #: packages/admin/src/components/Sidebar.tsx:459
-#: packages/admin/src/components/Widgets.tsx:986
+#: packages/admin/src/components/Widgets.tsx:1057
 #: packages/admin/src/router.tsx:622
 msgid "Content"
 msgstr "內容"
 
-#: packages/admin/src/components/Widgets.tsx:113
+#: packages/admin/src/components/Widgets.tsx:115
 msgid "Content Block"
 msgstr "內容區塊"
 
@@ -4280,7 +4284,7 @@ msgstr "數量"
 #: packages/admin/src/components/MenuList.tsx:244
 #: packages/admin/src/components/Redirects.tsx:314
 #: packages/admin/src/components/TaxonomyManager.tsx:827
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Create"
 msgstr "建立"
 
@@ -4437,7 +4441,7 @@ msgstr "建立分類項目，並變更內容的分類"
 msgid "Create Token"
 msgstr "建立權杖"
 
-#: packages/admin/src/components/Widgets.tsx:477
+#: packages/admin/src/components/Widgets.tsx:490
 msgid "Create Widget Area"
 msgstr "建立小工具區域"
 
@@ -4527,7 +4531,7 @@ msgstr "正在建立裁切副本..."
 #: packages/admin/src/components/Sections.tsx:306
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:561
 #: packages/admin/src/components/TaxonomyManager.tsx:1023
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Creating..."
 msgstr "正在建立…"
 
@@ -4751,8 +4755,8 @@ msgstr "在程式碼中定義"
 #: packages/admin/src/components/TaxonomyManager.tsx:448
 #: packages/admin/src/components/TaxonomyManager.tsx:1414
 #: packages/admin/src/components/TaxonomyManager.tsx:1430
-#: packages/admin/src/components/Widgets.tsx:793
-#: packages/admin/src/components/Widgets.tsx:915
+#: packages/admin/src/components/Widgets.tsx:810
+#: packages/admin/src/components/Widgets.tsx:971
 #: packages/admin/src/routes/byline-schema.tsx:359
 #: packages/admin/src/routes/byline-schema.tsx:454
 msgid "Delete"
@@ -4778,7 +4782,7 @@ msgstr "要刪除「{0}」嗎？"
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:343
 #: packages/admin/src/components/settings/BackupSettings.tsx:329
 #: packages/admin/src/components/TaxonomyManager.tsx:445
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:926
 #: packages/admin/src/routes/byline-schema.tsx:451
 msgid "Delete {0}"
 msgstr "刪除 {0}"
@@ -4794,7 +4798,7 @@ msgid "Delete {0} menu"
 msgstr "刪除 {0} 選單"
 
 #. placeholder {0}: area.label
-#: packages/admin/src/components/Widgets.tsx:741
+#: packages/admin/src/components/Widgets.tsx:757
 msgid "Delete {0} widget area"
 msgstr "刪除 {0} 小工具區域"
 
@@ -4943,11 +4947,11 @@ msgstr "刪除分類法"
 msgid "Delete video"
 msgstr "刪除影片"
 
-#: packages/admin/src/components/Widgets.tsx:791
+#: packages/admin/src/components/Widgets.tsx:808
 msgid "Delete Widget Area?"
 msgstr "要刪除小工具區域嗎？"
 
-#: packages/admin/src/components/Widgets.tsx:913
+#: packages/admin/src/components/Widgets.tsx:969
 msgid "Delete widget?"
 msgstr "要刪除小工具嗎？"
 
@@ -4988,8 +4992,8 @@ msgstr "刪除「{0}」也會移除所有署名資料中的 {1, plural, one {# �
 #: packages/admin/src/components/settings/BackupSettings.tsx:370
 #: packages/admin/src/components/TaxonomyManager.tsx:1415
 #: packages/admin/src/components/TaxonomyManager.tsx:1431
-#: packages/admin/src/components/Widgets.tsx:794
-#: packages/admin/src/components/Widgets.tsx:916
+#: packages/admin/src/components/Widgets.tsx:811
+#: packages/admin/src/components/Widgets.tsx:972
 #: packages/admin/src/routes/bylines.tsx:540
 msgid "Deleting..."
 msgstr "正在刪除..."
@@ -5065,7 +5069,7 @@ msgstr "說明此區段的用途…"
 #: packages/admin/src/components/RegistryPluginDetail.tsx:909
 #: packages/admin/src/components/SectionEditor.tsx:278
 #: packages/admin/src/components/Sections.tsx:289
-#: packages/admin/src/components/Widgets.tsx:511
+#: packages/admin/src/components/Widgets.tsx:524
 msgid "Description"
 msgstr "說明"
 
@@ -5174,6 +5178,8 @@ msgid "Disallow AI training"
 msgstr "不允許 AI 訓練"
 
 #: packages/admin/src/components/MediaDetailPanel.tsx:1886
+#: packages/admin/src/components/Widgets.tsx:952
+#: packages/admin/src/components/Widgets.tsx:954
 msgid "Discard"
 msgstr "捨棄"
 
@@ -5189,6 +5195,10 @@ msgstr "要捨棄變更嗎？"
 #: packages/admin/src/components/ContentSettingsPanel.tsx:348
 msgid "Discard draft changes?"
 msgstr "要捨棄草稿變更嗎？"
+
+#: packages/admin/src/components/Widgets.tsx:950
+msgid "Discard widget changes?"
+msgstr ""
 
 #: packages/admin/src/components/ContentSettingsPanel.tsx:351
 #: packages/admin/src/components/MediaDetailPanel.tsx:1887
@@ -5223,15 +5233,15 @@ msgstr "關閉區段錯誤訊息"
 msgid "Dismiss table paste error"
 msgstr "關閉貼上表格的錯誤訊息"
 
-#: packages/admin/src/components/Widgets.tsx:142
+#: packages/admin/src/components/Widgets.tsx:144
 msgid "Display a list of recent posts"
 msgstr "顯示近期文章清單"
 
-#: packages/admin/src/components/Widgets.tsx:120
+#: packages/admin/src/components/Widgets.tsx:122
 msgid "Display a navigation menu"
 msgstr "顯示導覽選單"
 
-#: packages/admin/src/components/Widgets.tsx:152
+#: packages/admin/src/components/Widgets.tsx:154
 msgid "Display category list"
 msgstr "顯示分類清單"
 
@@ -5248,7 +5258,7 @@ msgstr "顯示尺寸"
 msgid "Display Size"
 msgstr "顯示尺寸"
 
-#: packages/admin/src/components/Widgets.tsx:160
+#: packages/admin/src/components/Widgets.tsx:162
 msgid "Display tag cloud"
 msgstr "顯示標籤雲"
 
@@ -5424,7 +5434,7 @@ msgstr "將檔案拖放到這裡"
 msgid "Drag and drop or click to browse (.xml)"
 msgstr "拖放或按一下以瀏覽 (.xml)"
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drag here to add"
 msgstr "拖曳至此處以新增"
 
@@ -5435,15 +5445,15 @@ msgstr "拖曳以重新排序"
 #. placeholder {0}: field.label
 #. placeholder {0}: widget.title ?? t`widget`
 #: packages/admin/src/components/ContentTypeEditor.tsx:967
-#: packages/admin/src/components/Widgets.tsx:874
+#: packages/admin/src/components/Widgets.tsx:902
 msgid "Drag to reorder {0}"
 msgstr "拖曳以重新排序 {0}"
 
-#: packages/admin/src/components/Widgets.tsx:781
+#: packages/admin/src/components/Widgets.tsx:798
 msgid "Drag widgets here to add them"
 msgstr "將小工具拖曳至此處即可新增"
 
-#: packages/admin/src/components/Widgets.tsx:543
+#: packages/admin/src/components/Widgets.tsx:556
 msgid "Drag widgets into an area to add them"
 msgstr "將小工具拖曳至區域即可新增"
 
@@ -5467,7 +5477,7 @@ msgstr "放開檔案以上傳"
 msgid "Drop one image at a time."
 msgstr "一次只能拖放一張圖片。"
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drop to add widget"
 msgstr "放開以新增小工具"
 
@@ -6070,7 +6080,7 @@ msgstr "請輸入完整網址，例如 https://example.com。"
 #: packages/admin/src/components/MenuEditor.tsx:254
 #: packages/admin/src/components/MenuList.tsx:40
 #: packages/admin/src/components/TaxonomyManager.tsx:119
-#: packages/admin/src/components/Widgets.tsx:200
+#: packages/admin/src/components/Widgets.tsx:202
 msgid "Enter a label."
 msgstr "請輸入標籤。"
 
@@ -6083,7 +6093,7 @@ msgstr "請輸入大於或等於最小值的最大值。"
 #: packages/admin/src/components/RelationForm.tsx:194
 #: packages/admin/src/components/TaxonomyManager.tsx:104
 #: packages/admin/src/components/TaxonomyManager.tsx:124
-#: packages/admin/src/components/Widgets.tsx:196
+#: packages/admin/src/components/Widgets.tsx:198
 msgid "Enter a name."
 msgstr "請輸入名稱。"
 
@@ -6260,11 +6270,11 @@ msgstr "連結來源端的內容"
 msgid "Error"
 msgstr "錯誤"
 
-#: packages/admin/src/components/Widgets.tsx:287
+#: packages/admin/src/components/Widgets.tsx:299
 msgid "Error adding widget"
 msgstr "新增小工具時發生錯誤"
 
-#: packages/admin/src/components/Widgets.tsx:365
+#: packages/admin/src/components/Widgets.tsx:377
 msgid "Error reordering widgets"
 msgstr "重新排序小工具時發生錯誤"
 
@@ -6272,7 +6282,7 @@ msgstr "重新排序小工具時發生錯誤"
 msgid "Error saving section"
 msgstr "儲存區段時發生錯誤"
 
-#: packages/admin/src/components/Widgets.tsx:856
+#: packages/admin/src/components/Widgets.tsx:884
 msgid "Error updating widget"
 msgstr "更新小工具時發生錯誤"
 
@@ -7953,7 +7963,7 @@ msgstr "群組"
 msgid "Group (optional)"
 msgstr "群組 (選填)"
 
-#: packages/admin/src/components/Widgets.tsx:178
+#: packages/admin/src/components/Widgets.tsx:180
 msgid "Group by"
 msgstr "分組依據"
 
@@ -8872,6 +8882,10 @@ msgstr "JSX"
 msgid "Keep aspect ratio"
 msgstr "維持長寬比"
 
+#: packages/admin/src/components/Widgets.tsx:953
+msgid "Keep editing"
+msgstr ""
+
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:316
 msgid "Keep editing paused and deploy a compatible EmDash version before continuing."
 msgstr "請繼續暫停編輯，並先部署相容的 EmDash 版本，再繼續操作。"
@@ -8940,7 +8954,7 @@ msgstr "Kotlin"
 #: packages/admin/src/components/MenuList.tsx:203
 #: packages/admin/src/components/MenuList.tsx:206
 #: packages/admin/src/components/TaxonomyManager.tsx:962
-#: packages/admin/src/components/Widgets.tsx:501
+#: packages/admin/src/components/Widgets.tsx:514
 #: packages/admin/src/routes/byline-schema.tsx:224
 msgid "Label"
 msgstr "標籤"
@@ -9072,7 +9086,7 @@ msgstr "媒體庫"
 msgid "License"
 msgstr "授權"
 
-#: packages/admin/src/components/Widgets.tsx:181
+#: packages/admin/src/components/Widgets.tsx:183
 msgid "Limit"
 msgstr "限制"
 
@@ -9366,7 +9380,7 @@ msgstr "正在載入匯入計畫…"
 msgid "Loading usage"
 msgstr "正在載入使用資訊"
 
-#: packages/admin/src/components/Widgets.tsx:440
+#: packages/admin/src/components/Widgets.tsx:452
 msgid "Loading widgets..."
 msgstr "正在載入小工具…"
 
@@ -9490,7 +9504,7 @@ msgstr "Lua"
 msgid "Main library"
 msgstr "主要媒體庫"
 
-#: packages/admin/src/components/Widgets.tsx:504
+#: packages/admin/src/components/Widgets.tsx:517
 msgid "Main Sidebar"
 msgstr "主要側邊欄"
 
@@ -9508,7 +9522,7 @@ msgstr "管理 {1} 的 {0}"
 msgid "Manage bylines in {entryLocale}"
 msgstr "管理 {entryLocale} 的署名"
 
-#: packages/admin/src/components/Widgets.tsx:458
+#: packages/admin/src/components/Widgets.tsx:471
 msgid "Manage content widgets in your widget areas"
 msgstr "管理小工具區域中的內容小工具"
 
@@ -9620,7 +9634,7 @@ msgstr "上限"
 msgid "Maximum blocks"
 msgstr "區塊數量上限"
 
-#: packages/admin/src/components/Widgets.tsx:163
+#: packages/admin/src/components/Widgets.tsx:165
 msgid "Maximum tags"
 msgstr "標籤數上限"
 
@@ -9740,8 +9754,8 @@ msgstr ""
 msgid "Medium section heading"
 msgstr "中型區段標題"
 
-#: packages/admin/src/components/Widgets.tsx:119
-#: packages/admin/src/components/Widgets.tsx:1001
+#: packages/admin/src/components/Widgets.tsx:121
+#: packages/admin/src/components/Widgets.tsx:1072
 msgid "Menu"
 msgstr "選單"
 
@@ -9890,11 +9904,11 @@ msgstr "修改內容集合結構描述"
 msgid "Month"
 msgstr "月份"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Monthly"
 msgstr "每月"
 
-#: packages/admin/src/components/Widgets.tsx:175
+#: packages/admin/src/components/Widgets.tsx:177
 msgid "Monthly/yearly archives"
 msgstr "每月/每年彙整"
 
@@ -10172,7 +10186,7 @@ msgstr "我的精彩網誌"
 #: packages/admin/src/components/ThemeMarketplaceBrowse.tsx:37
 #: packages/admin/src/components/users/UserDetail.tsx:143
 #: packages/admin/src/components/users/UserDetail.tsx:150
-#: packages/admin/src/components/Widgets.tsx:491
+#: packages/admin/src/components/Widgets.tsx:504
 msgid "Name"
 msgstr "名稱"
 
@@ -10784,7 +10798,7 @@ msgstr "目前沒有使用者。"
 msgid "No versions yet"
 msgstr "尚無版本"
 
-#: packages/admin/src/components/Widgets.tsx:580
+#: packages/admin/src/components/Widgets.tsx:593
 msgid "No widget areas yet. Create one to get started."
 msgstr "目前沒有小工具區域。請先建立一個。"
 
@@ -10882,7 +10896,7 @@ msgstr "現在 · {time}"
 msgid "Number"
 msgstr "數字"
 
-#: packages/admin/src/components/Widgets.tsx:144
+#: packages/admin/src/components/Widgets.tsx:146
 msgid "Number of posts"
 msgstr "文章數量"
 
@@ -11448,7 +11462,7 @@ msgstr "選取這個內容項目連結到的項目後，編輯者就能拖曳調
 msgid "picks {0}"
 msgstr "選取 {0}"
 
-#: packages/admin/src/components/Widgets.tsx:170
+#: packages/admin/src/components/Widgets.tsx:172
 msgid "Placeholder text"
 msgstr "預留位置文字"
 
@@ -12085,7 +12099,7 @@ msgstr "近期活動"
 msgid "Recent exports"
 msgstr "最近的匯出記錄"
 
-#: packages/admin/src/components/Widgets.tsx:141
+#: packages/admin/src/components/Widgets.tsx:143
 msgid "Recent Posts"
 msgstr "近期文章"
 
@@ -12958,7 +12972,7 @@ msgstr "正在撤銷…"
 msgid "Rich Text"
 msgstr "多格式文字"
 
-#: packages/admin/src/components/Widgets.tsx:114
+#: packages/admin/src/components/Widgets.tsx:116
 msgid "Rich text content"
 msgstr "多格式文字內容"
 
@@ -13077,7 +13091,7 @@ msgstr "範例內容"
 #: packages/admin/src/components/Redirects.tsx:313
 #: packages/admin/src/components/SaveButton.tsx:51
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:426
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Save"
 msgstr "儲存"
 
@@ -13195,7 +13209,7 @@ msgstr "儲存後會建立草稿，暫時不會顯示在網站上。首次儲存
 #: packages/admin/src/components/settings/EmailSettings.tsx:325
 #: packages/admin/src/components/TaxonomyManager.tsx:827
 #: packages/admin/src/components/users/UserDetail.tsx:321
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Saving..."
 msgstr "正在儲存…"
 
@@ -13338,7 +13352,7 @@ msgstr "SCSS"
 #: packages/admin/src/components/ContentTypeEditor.tsx:108
 #: packages/admin/src/components/Settings.tsx:178
 #: packages/admin/src/components/Settings.tsx:178
-#: packages/admin/src/components/Widgets.tsx:167
+#: packages/admin/src/components/Widgets.tsx:169
 msgid "Search"
 msgstr "搜尋"
 
@@ -13442,7 +13456,7 @@ msgstr "搜尋程式語言…"
 msgid "Search for an IANA timezone (e.g., Europe/London)"
 msgstr "搜尋 IANA 時區 (例如 Europe/London)"
 
-#: packages/admin/src/components/Widgets.tsx:168
+#: packages/admin/src/components/Widgets.tsx:170
 msgid "Search form"
 msgstr "搜尋表單"
 
@@ -13663,7 +13677,7 @@ msgstr "選取 {title}"
 msgid "Select a collection"
 msgstr "選取集合"
 
-#: packages/admin/src/components/Widgets.tsx:1043
+#: packages/admin/src/components/Widgets.tsx:1114
 msgid "Select a component..."
 msgstr "選取元件..."
 
@@ -13676,7 +13690,7 @@ msgstr "選取內容類型"
 msgid "Select a location"
 msgstr "選取位置"
 
-#: packages/admin/src/components/Widgets.tsx:1006
+#: packages/admin/src/components/Widgets.tsx:1077
 msgid "Select a menu..."
 msgstr "選取選單…"
 
@@ -14045,15 +14059,15 @@ msgstr "顯示 {label}"
 msgid "Show changes"
 msgstr "顯示變更"
 
-#: packages/admin/src/components/Widgets.tsx:162
+#: packages/admin/src/components/Widgets.tsx:164
 msgid "Show count"
 msgstr "顯示數量"
 
-#: packages/admin/src/components/Widgets.tsx:146
+#: packages/admin/src/components/Widgets.tsx:148
 msgid "Show date"
 msgstr "顯示日期"
 
-#: packages/admin/src/components/Widgets.tsx:155
+#: packages/admin/src/components/Widgets.tsx:157
 msgid "Show hierarchy"
 msgstr "顯示階層"
 
@@ -14061,7 +14075,7 @@ msgstr "顯示階層"
 msgid "Show older versions"
 msgstr "顯示更早的版本"
 
-#: packages/admin/src/components/Widgets.tsx:154
+#: packages/admin/src/components/Widgets.tsx:156
 msgid "Show post count"
 msgstr "顯示文章數量"
 
@@ -14069,7 +14083,7 @@ msgstr "顯示文章數量"
 msgid "Show settings"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:145
+#: packages/admin/src/components/Widgets.tsx:147
 msgid "Show thumbnails"
 msgstr "顯示縮圖"
 
@@ -14776,7 +14790,7 @@ msgid "Tagline"
 msgstr "網站標語"
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:214
-#: packages/admin/src/components/Widgets.tsx:159
+#: packages/admin/src/components/Widgets.tsx:161
 msgid "Tags"
 msgstr "標籤"
 
@@ -15857,7 +15871,7 @@ msgstr "這個版本未顯示在網站上"
 msgid "This video can't be played."
 msgstr "無法播放這部影片。"
 
-#: packages/admin/src/components/Widgets.tsx:792
+#: packages/admin/src/components/Widgets.tsx:809
 msgid "This will delete the widget area and all its widgets. This action cannot be undone."
 msgstr "這會刪除小工具區域及其中的所有小工具。此動作無法復原。"
 
@@ -15913,7 +15927,7 @@ msgstr "時區"
 #: packages/admin/src/components/ContentList.tsx:970
 #: packages/admin/src/components/SectionEditor.tsx:254
 #: packages/admin/src/components/Sections.tsx:258
-#: packages/admin/src/components/Widgets.tsx:978
+#: packages/admin/src/components/Widgets.tsx:1049
 msgid "Title"
 msgstr "標題"
 
@@ -16364,6 +16378,7 @@ msgstr "尚未儲存"
 
 #: packages/admin/src/components/ContentEditor.tsx:3270
 #: packages/admin/src/components/ContentEditor.tsx:3279
+#: packages/admin/src/components/Widgets.tsx:919
 msgid "Unsaved changes"
 msgstr "有尚未儲存的變更"
 
@@ -16401,9 +16416,9 @@ msgstr "未命名"
 msgid "Untitled file"
 msgstr "未命名檔案"
 
-#: packages/admin/src/components/Widgets.tsx:613
-#: packages/admin/src/components/Widgets.tsx:881
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:627
+#: packages/admin/src/components/Widgets.tsx:917
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "Untitled Widget"
 msgstr "未命名小工具"
 
@@ -16652,7 +16667,7 @@ msgstr "網址與語言"
 msgid "URL Pattern"
 msgstr "網址模式"
 
-#: packages/admin/src/components/Widgets.tsx:147
+#: packages/admin/src/components/Widgets.tsx:149
 msgid "URL template (e.g. /blog/:slug)"
 msgstr "網址範本 (例如 /blog/:slug)"
 
@@ -16750,7 +16765,7 @@ msgstr "請使用小寫字母、數字與連字號，並以字母開頭。"
 #: packages/admin/src/components/BylineFormDialog.tsx:422
 #: packages/admin/src/components/MenuList.tsx:44
 #: packages/admin/src/components/Sections.tsx:100
-#: packages/admin/src/components/Widgets.tsx:198
+#: packages/admin/src/components/Widgets.tsx:200
 msgid "Use lowercase letters, numbers, and hyphens."
 msgstr "請使用小寫字母、數字和連字號。"
 
@@ -17242,20 +17257,20 @@ msgstr "寬幅"
 msgid "Wider"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:874
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:902
+#: packages/admin/src/components/Widgets.tsx:926
 msgid "widget"
 msgstr "小工具"
 
-#: packages/admin/src/components/Widgets.tsx:283
+#: packages/admin/src/components/Widgets.tsx:295
 msgid "Widget added"
 msgstr "小工具已新增"
 
-#: packages/admin/src/components/Widgets.tsx:264
+#: packages/admin/src/components/Widgets.tsx:276
 msgid "Widget area created"
 msgstr "小工具區域已建立"
 
-#: packages/admin/src/components/Widgets.tsx:722
+#: packages/admin/src/components/Widgets.tsx:738
 msgid "Widget area deleted"
 msgstr "已刪除小工具區域"
 
@@ -17263,15 +17278,15 @@ msgstr "已刪除小工具區域"
 msgid "Widget areas"
 msgstr "小工具區域"
 
-#: packages/admin/src/components/Widgets.tsx:844
+#: packages/admin/src/components/Widgets.tsx:872
 msgid "Widget deleted"
 msgstr "小工具已刪除"
 
-#: packages/admin/src/components/Widgets.tsx:981
+#: packages/admin/src/components/Widgets.tsx:1052
 msgid "Widget title"
 msgstr "小工具標題"
 
-#: packages/admin/src/components/Widgets.tsx:852
+#: packages/admin/src/components/Widgets.tsx:880
 msgid "Widget updated"
 msgstr "已更新小工具"
 
@@ -17280,7 +17295,7 @@ msgstr "已更新小工具"
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
 #: packages/admin/src/components/Sidebar.tsx:536
-#: packages/admin/src/components/Widgets.tsx:456
+#: packages/admin/src/components/Widgets.tsx:469
 #: packages/admin/src/components/WordPressImport.tsx:1209
 #: packages/admin/src/router.tsx:3551
 msgid "Widgets"
@@ -17356,7 +17371,7 @@ msgstr "撰寫 HTML…"
 msgid "Write JavaScript…"
 msgstr "撰寫 JavaScript…"
 
-#: packages/admin/src/components/Widgets.tsx:991
+#: packages/admin/src/components/Widgets.tsx:1062
 msgid "Write widget content..."
 msgstr "撰寫小工具內容..."
 
@@ -17380,7 +17395,7 @@ msgstr "xxxx xxxx xxxx xxxx xxxx xxxx"
 msgid "YAML"
 msgstr "YAML"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Yearly"
 msgstr "每年"
 

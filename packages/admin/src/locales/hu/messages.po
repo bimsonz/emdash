@@ -162,7 +162,7 @@ msgid "\"{0}\" will be removed from this menu. This action cannot be undone."
 msgstr "A(z) „{0}” el lesz távolítva ebből a menüből. A művelet nem vonható vissza."
 
 #. placeholder {0}: widget.title || t`Untitled Widget`
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "\"{0}\" will be removed from this widget area. This action cannot be undone."
 msgstr "A(z) „{0}” el lesz távolítva erről a widgetterületről. A művelet nem vonható vissza."
 
@@ -1411,7 +1411,7 @@ msgstr "Egy lépés sikertelen volt, újrapróbálás következik ({0})."
 msgid "A value does not fit this site’s database"
 msgstr "Egy érték nem tárolható a weboldal adatbázisában"
 
-#: packages/admin/src/components/Widgets.tsx:479
+#: packages/admin/src/components/Widgets.tsx:492
 msgid "A widget area is a place in your theme, such as a sidebar, that holds widgets."
 msgstr "A widgetterület a téma egy olyan része, például az oldalsáv, amely widgeteket tartalmaz."
 
@@ -1818,7 +1818,7 @@ msgstr "Kifejezés hozzáadása"
 msgid "Add to posts"
 msgstr "Hozzáadás bejegyzésekhez"
 
-#: packages/admin/src/components/Widgets.tsx:472
+#: packages/admin/src/components/Widgets.tsx:485
 msgid "Add Widget Area"
 msgstr "Widgetterület hozzáadása"
 
@@ -2293,7 +2293,7 @@ msgstr "Ezt a slugot már egy másik kifejezés használja. Adj meg másikat."
 msgid "Another user already uses this email address. Enter a different one."
 msgstr "Ezt az e-mail-címet már egy másik felhasználó használja. Adj meg másikat."
 
-#: packages/admin/src/components/Widgets.tsx:307
+#: packages/admin/src/components/Widgets.tsx:319
 msgid "Another widget area already uses this name. Enter a different one."
 msgstr "Ezt a nevet már egy másik widgetterület használja. Adj meg másikat."
 
@@ -2318,7 +2318,7 @@ msgstr "A visszaállítás közben a módosított mezőkbe írt szöveg elvész.
 msgid "API Tokens"
 msgstr "API tokenek"
 
-#: packages/admin/src/components/Widgets.tsx:513
+#: packages/admin/src/components/Widgets.tsx:526
 msgid "Appears on posts and pages"
 msgstr "Bejegyzéseken és oldalakon jelenik meg"
 
@@ -2394,7 +2394,7 @@ msgid "Archived"
 msgstr "Archiválva"
 
 #: packages/admin/src/components/AllowedTypesEditor.tsx:97
-#: packages/admin/src/components/Widgets.tsx:174
+#: packages/admin/src/components/Widgets.tsx:176
 msgid "Archives"
 msgstr "Archívumok"
 
@@ -2601,7 +2601,7 @@ msgstr "Elérhető ezen a nyelven: {0}"
 msgid "Available Providers"
 msgstr "Elérhető szolgáltatók"
 
-#: packages/admin/src/components/Widgets.tsx:542
+#: packages/admin/src/components/Widgets.tsx:555
 msgid "Available Widgets"
 msgstr "Elérhető widgetek"
 
@@ -2990,7 +2990,7 @@ msgstr "Az EmDash nem érhető el"
 #: packages/admin/src/components/TaxonomyManager.tsx:825
 #: packages/admin/src/components/TaxonomyManager.tsx:1021
 #: packages/admin/src/components/users/InviteUserModal.tsx:232
-#: packages/admin/src/components/Widgets.tsx:524
+#: packages/admin/src/components/Widgets.tsx:537
 #: packages/admin/src/components/WordPressImport.tsx:1967
 #: packages/admin/src/locales/KumoTranslationsProvider.tsx:14
 msgid "Cancel"
@@ -3061,7 +3061,7 @@ msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "A rögzítés előkészítése folyamatban. A beállítás befejezéséig ne folytasd a szerkesztést."
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:205
-#: packages/admin/src/components/Widgets.tsx:151
+#: packages/admin/src/components/Widgets.tsx:153
 msgid "Categories"
 msgstr "Kategóriák"
 
@@ -3630,6 +3630,10 @@ msgstr "Összes összecsukása"
 msgid "Collapse details"
 msgstr "Részletek összecsukása"
 
+#: packages/admin/src/components/Widgets.tsx:951
+msgid "Collapsing this widget will discard your unsaved changes."
+msgstr ""
+
 #: packages/admin/src/components/users/InviteUserModal.tsx:187
 msgid "colleague@example.com"
 msgstr "colleague@example.com"
@@ -3772,7 +3776,7 @@ msgstr "Kész"
 msgid "Complete signup"
 msgstr "Regisztráció befejezése"
 
-#: packages/admin/src/components/Widgets.tsx:1018
+#: packages/admin/src/components/Widgets.tsx:1089
 msgid "Component"
 msgstr "Komponens"
 
@@ -3860,12 +3864,12 @@ msgstr "tartalom"
 #: packages/admin/src/components/Dashboard.tsx:499
 #: packages/admin/src/components/SectionEditor.tsx:197
 #: packages/admin/src/components/Sidebar.tsx:459
-#: packages/admin/src/components/Widgets.tsx:986
+#: packages/admin/src/components/Widgets.tsx:1057
 #: packages/admin/src/router.tsx:622
 msgid "Content"
 msgstr "Tartalom"
 
-#: packages/admin/src/components/Widgets.tsx:113
+#: packages/admin/src/components/Widgets.tsx:115
 msgid "Content Block"
 msgstr "Tartalomblokk"
 
@@ -4280,7 +4284,7 @@ msgstr "Darab"
 #: packages/admin/src/components/MenuList.tsx:244
 #: packages/admin/src/components/Redirects.tsx:314
 #: packages/admin/src/components/TaxonomyManager.tsx:827
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Create"
 msgstr "Létrehozás"
 
@@ -4437,7 +4441,7 @@ msgstr "Taxonómiai kifejezések létrehozása és a tartalom besorolásának m�
 msgid "Create Token"
 msgstr "Token létrehozása"
 
-#: packages/admin/src/components/Widgets.tsx:477
+#: packages/admin/src/components/Widgets.tsx:490
 msgid "Create Widget Area"
 msgstr "Widgetterület létrehozása"
 
@@ -4527,7 +4531,7 @@ msgstr "Vágott másolat létrehozása..."
 #: packages/admin/src/components/Sections.tsx:306
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:561
 #: packages/admin/src/components/TaxonomyManager.tsx:1023
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Creating..."
 msgstr "Létrehozás..."
 
@@ -4751,8 +4755,8 @@ msgstr "Kódban definiálva"
 #: packages/admin/src/components/TaxonomyManager.tsx:448
 #: packages/admin/src/components/TaxonomyManager.tsx:1414
 #: packages/admin/src/components/TaxonomyManager.tsx:1430
-#: packages/admin/src/components/Widgets.tsx:793
-#: packages/admin/src/components/Widgets.tsx:915
+#: packages/admin/src/components/Widgets.tsx:810
+#: packages/admin/src/components/Widgets.tsx:971
 #: packages/admin/src/routes/byline-schema.tsx:359
 #: packages/admin/src/routes/byline-schema.tsx:454
 msgid "Delete"
@@ -4778,7 +4782,7 @@ msgstr "Törlöd ezt: „{0}”?"
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:343
 #: packages/admin/src/components/settings/BackupSettings.tsx:329
 #: packages/admin/src/components/TaxonomyManager.tsx:445
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:926
 #: packages/admin/src/routes/byline-schema.tsx:451
 msgid "Delete {0}"
 msgstr "{0} törlése"
@@ -4794,7 +4798,7 @@ msgid "Delete {0} menu"
 msgstr "{0} menü törlése"
 
 #. placeholder {0}: area.label
-#: packages/admin/src/components/Widgets.tsx:741
+#: packages/admin/src/components/Widgets.tsx:757
 msgid "Delete {0} widget area"
 msgstr "{0} widgetterület törlése"
 
@@ -4943,11 +4947,11 @@ msgstr "Taxonómia törlése"
 msgid "Delete video"
 msgstr "Videó törlése"
 
-#: packages/admin/src/components/Widgets.tsx:791
+#: packages/admin/src/components/Widgets.tsx:808
 msgid "Delete Widget Area?"
 msgstr "Törlöd a widgetterületet?"
 
-#: packages/admin/src/components/Widgets.tsx:913
+#: packages/admin/src/components/Widgets.tsx:969
 msgid "Delete widget?"
 msgstr "Törlöd a widgetet?"
 
@@ -4988,8 +4992,8 @@ msgstr "\"{0}\" törlése az összes szerzői leírásból eltávolítja a hozz�
 #: packages/admin/src/components/settings/BackupSettings.tsx:370
 #: packages/admin/src/components/TaxonomyManager.tsx:1415
 #: packages/admin/src/components/TaxonomyManager.tsx:1431
-#: packages/admin/src/components/Widgets.tsx:794
-#: packages/admin/src/components/Widgets.tsx:916
+#: packages/admin/src/components/Widgets.tsx:811
+#: packages/admin/src/components/Widgets.tsx:972
 #: packages/admin/src/routes/bylines.tsx:540
 msgid "Deleting..."
 msgstr "Törlés..."
@@ -5065,7 +5069,7 @@ msgstr "Írd le, mire való ez a szakasz..."
 #: packages/admin/src/components/RegistryPluginDetail.tsx:909
 #: packages/admin/src/components/SectionEditor.tsx:278
 #: packages/admin/src/components/Sections.tsx:289
-#: packages/admin/src/components/Widgets.tsx:511
+#: packages/admin/src/components/Widgets.tsx:524
 msgid "Description"
 msgstr "Leírás"
 
@@ -5174,6 +5178,8 @@ msgid "Disallow AI training"
 msgstr "MI-tanítás tiltása"
 
 #: packages/admin/src/components/MediaDetailPanel.tsx:1886
+#: packages/admin/src/components/Widgets.tsx:952
+#: packages/admin/src/components/Widgets.tsx:954
 msgid "Discard"
 msgstr "Elvetés"
 
@@ -5189,6 +5195,10 @@ msgstr "Elveted a módosításokat?"
 #: packages/admin/src/components/ContentSettingsPanel.tsx:348
 msgid "Discard draft changes?"
 msgstr "Elveted a vázlat módosításait?"
+
+#: packages/admin/src/components/Widgets.tsx:950
+msgid "Discard widget changes?"
+msgstr ""
 
 #: packages/admin/src/components/ContentSettingsPanel.tsx:351
 #: packages/admin/src/components/MediaDetailPanel.tsx:1887
@@ -5223,15 +5233,15 @@ msgstr "Szakaszhiba bezárása"
 msgid "Dismiss table paste error"
 msgstr "Táblázatbeillesztési hiba bezárása"
 
-#: packages/admin/src/components/Widgets.tsx:142
+#: packages/admin/src/components/Widgets.tsx:144
 msgid "Display a list of recent posts"
 msgstr "Legutóbbi bejegyzések listájának megjelenítése"
 
-#: packages/admin/src/components/Widgets.tsx:120
+#: packages/admin/src/components/Widgets.tsx:122
 msgid "Display a navigation menu"
 msgstr "Navigációs menü megjelenítése"
 
-#: packages/admin/src/components/Widgets.tsx:152
+#: packages/admin/src/components/Widgets.tsx:154
 msgid "Display category list"
 msgstr "Kategórialista megjelenítése"
 
@@ -5248,7 +5258,7 @@ msgstr "Megjelenítési méret"
 msgid "Display Size"
 msgstr "Megjelenítési méret"
 
-#: packages/admin/src/components/Widgets.tsx:160
+#: packages/admin/src/components/Widgets.tsx:162
 msgid "Display tag cloud"
 msgstr "Címkefelhő megjelenítése"
 
@@ -5424,7 +5434,7 @@ msgstr "Húzd ide a fájlokat"
 msgid "Drag and drop or click to browse (.xml)"
 msgstr "Húzd ide, vagy kattints a tallózáshoz (.xml)"
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drag here to add"
 msgstr "Húzd ide a hozzáadáshoz"
 
@@ -5435,15 +5445,15 @@ msgstr "Húzd az átrendezéshez"
 #. placeholder {0}: field.label
 #. placeholder {0}: widget.title ?? t`widget`
 #: packages/admin/src/components/ContentTypeEditor.tsx:967
-#: packages/admin/src/components/Widgets.tsx:874
+#: packages/admin/src/components/Widgets.tsx:902
 msgid "Drag to reorder {0}"
 msgstr "Húzd az átrendezéshez: {0}"
 
-#: packages/admin/src/components/Widgets.tsx:781
+#: packages/admin/src/components/Widgets.tsx:798
 msgid "Drag widgets here to add them"
 msgstr "Húzd ide a widgeteket a hozzáadáshoz"
 
-#: packages/admin/src/components/Widgets.tsx:543
+#: packages/admin/src/components/Widgets.tsx:556
 msgid "Drag widgets into an area to add them"
 msgstr "Húzd a widgeteket egy területre a hozzáadáshoz"
 
@@ -5467,7 +5477,7 @@ msgstr "Húzd ide a feltöltendő fájlokat"
 msgid "Drop one image at a time."
 msgstr "Egyszerre egy képet húzz ide."
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drop to add widget"
 msgstr "Engedd el a widget hozzáadásához"
 
@@ -6070,7 +6080,7 @@ msgstr "Adj meg egy teljes URL-címet, például https://example.com."
 #: packages/admin/src/components/MenuEditor.tsx:254
 #: packages/admin/src/components/MenuList.tsx:40
 #: packages/admin/src/components/TaxonomyManager.tsx:119
-#: packages/admin/src/components/Widgets.tsx:200
+#: packages/admin/src/components/Widgets.tsx:202
 msgid "Enter a label."
 msgstr "Adj meg egy címkét."
 
@@ -6083,7 +6093,7 @@ msgstr "Adj meg a minimummal legalább megegyező maximumot."
 #: packages/admin/src/components/RelationForm.tsx:194
 #: packages/admin/src/components/TaxonomyManager.tsx:104
 #: packages/admin/src/components/TaxonomyManager.tsx:124
-#: packages/admin/src/components/Widgets.tsx:196
+#: packages/admin/src/components/Widgets.tsx:198
 msgid "Enter a name."
 msgstr "Adj meg egy nevet."
 
@@ -6260,11 +6270,11 @@ msgstr "bejegyzés a hivatkozó oldalon"
 msgid "Error"
 msgstr "Hiba"
 
-#: packages/admin/src/components/Widgets.tsx:287
+#: packages/admin/src/components/Widgets.tsx:299
 msgid "Error adding widget"
 msgstr "Hiba a widget hozzáadásakor"
 
-#: packages/admin/src/components/Widgets.tsx:365
+#: packages/admin/src/components/Widgets.tsx:377
 msgid "Error reordering widgets"
 msgstr "Hiba a widgetek átrendezésekor"
 
@@ -6272,7 +6282,7 @@ msgstr "Hiba a widgetek átrendezésekor"
 msgid "Error saving section"
 msgstr "Hiba a szakasz mentésekor"
 
-#: packages/admin/src/components/Widgets.tsx:856
+#: packages/admin/src/components/Widgets.tsx:884
 msgid "Error updating widget"
 msgstr "Hiba a widget frissítésekor"
 
@@ -7953,7 +7963,7 @@ msgstr "Csoport"
 msgid "Group (optional)"
 msgstr "Kategória (opcionális)"
 
-#: packages/admin/src/components/Widgets.tsx:178
+#: packages/admin/src/components/Widgets.tsx:180
 msgid "Group by"
 msgstr "Csoportosítás"
 
@@ -8872,6 +8882,10 @@ msgstr "JSX"
 msgid "Keep aspect ratio"
 msgstr "Képarány megtartása"
 
+#: packages/admin/src/components/Widgets.tsx:953
+msgid "Keep editing"
+msgstr ""
+
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:316
 msgid "Keep editing paused and deploy a compatible EmDash version before continuing."
 msgstr "Még ne folytasd a szerkesztést. Előbb telepíts egy kompatibilis EmDash-verziót."
@@ -8940,7 +8954,7 @@ msgstr "Kotlin"
 #: packages/admin/src/components/MenuList.tsx:203
 #: packages/admin/src/components/MenuList.tsx:206
 #: packages/admin/src/components/TaxonomyManager.tsx:962
-#: packages/admin/src/components/Widgets.tsx:501
+#: packages/admin/src/components/Widgets.tsx:514
 #: packages/admin/src/routes/byline-schema.tsx:224
 msgid "Label"
 msgstr "Címke"
@@ -9072,7 +9086,7 @@ msgstr "Könyvtár"
 msgid "License"
 msgstr "Licenc"
 
-#: packages/admin/src/components/Widgets.tsx:181
+#: packages/admin/src/components/Widgets.tsx:183
 msgid "Limit"
 msgstr "Korlát"
 
@@ -9366,7 +9380,7 @@ msgstr "Importálási terv betöltése…"
 msgid "Loading usage"
 msgstr "Felhasználási helyek betöltése"
 
-#: packages/admin/src/components/Widgets.tsx:440
+#: packages/admin/src/components/Widgets.tsx:452
 msgid "Loading widgets..."
 msgstr "Widgetek betöltése..."
 
@@ -9490,7 +9504,7 @@ msgstr "Lua"
 msgid "Main library"
 msgstr "Fő médiatár"
 
-#: packages/admin/src/components/Widgets.tsx:504
+#: packages/admin/src/components/Widgets.tsx:517
 msgid "Main Sidebar"
 msgstr "Fő oldalsáv"
 
@@ -9508,7 +9522,7 @@ msgstr "{0} kezelése ehhez: {1}"
 msgid "Manage bylines in {entryLocale}"
 msgstr "Szerzői sorok kezelése ezen a nyelven: {entryLocale}"
 
-#: packages/admin/src/components/Widgets.tsx:458
+#: packages/admin/src/components/Widgets.tsx:471
 msgid "Manage content widgets in your widget areas"
 msgstr "Tartalmi widgetek kezelése a widgetterületeken"
 
@@ -9620,7 +9634,7 @@ msgstr "Maximum"
 msgid "Maximum blocks"
 msgstr "Blokkok maximális száma"
 
-#: packages/admin/src/components/Widgets.tsx:163
+#: packages/admin/src/components/Widgets.tsx:165
 msgid "Maximum tags"
 msgstr "Címkék maximális száma"
 
@@ -9740,8 +9754,8 @@ msgstr ""
 msgid "Medium section heading"
 msgstr "Közepes szakaszcím"
 
-#: packages/admin/src/components/Widgets.tsx:119
-#: packages/admin/src/components/Widgets.tsx:1001
+#: packages/admin/src/components/Widgets.tsx:121
+#: packages/admin/src/components/Widgets.tsx:1072
 msgid "Menu"
 msgstr "Menü"
 
@@ -9890,11 +9904,11 @@ msgstr "Gyűjteménysémák módosítása"
 msgid "Month"
 msgstr "Hónap"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Monthly"
 msgstr "Havonta"
 
-#: packages/admin/src/components/Widgets.tsx:175
+#: packages/admin/src/components/Widgets.tsx:177
 msgid "Monthly/yearly archives"
 msgstr "Havi/éves archívum"
 
@@ -10172,7 +10186,7 @@ msgstr "My Awesome Blog"
 #: packages/admin/src/components/ThemeMarketplaceBrowse.tsx:37
 #: packages/admin/src/components/users/UserDetail.tsx:143
 #: packages/admin/src/components/users/UserDetail.tsx:150
-#: packages/admin/src/components/Widgets.tsx:491
+#: packages/admin/src/components/Widgets.tsx:504
 msgid "Name"
 msgstr "Név"
 
@@ -10784,7 +10798,7 @@ msgstr "Még nincsenek felhasználók."
 msgid "No versions yet"
 msgstr "Még nincsenek verziók"
 
-#: packages/admin/src/components/Widgets.tsx:580
+#: packages/admin/src/components/Widgets.tsx:593
 msgid "No widget areas yet. Create one to get started."
 msgstr "Még nincsenek widgetterületek. Hozz létre egyet a kezdéshez."
 
@@ -10882,7 +10896,7 @@ msgstr "Most · {time}"
 msgid "Number"
 msgstr "Szám"
 
-#: packages/admin/src/components/Widgets.tsx:144
+#: packages/admin/src/components/Widgets.tsx:146
 msgid "Number of posts"
 msgstr "Bejegyzések száma"
 
@@ -11448,7 +11462,7 @@ msgstr "Ha a bejegyzés által hivatkozott bejegyzéseket választod, a szerkesz
 msgid "picks {0}"
 msgstr "{0} kiválasztása"
 
-#: packages/admin/src/components/Widgets.tsx:170
+#: packages/admin/src/components/Widgets.tsx:172
 msgid "Placeholder text"
 msgstr "Helyőrző szövege"
 
@@ -12085,7 +12099,7 @@ msgstr "Legutóbbi tevékenység"
 msgid "Recent exports"
 msgstr "Legutóbbi exportálások"
 
-#: packages/admin/src/components/Widgets.tsx:141
+#: packages/admin/src/components/Widgets.tsx:143
 msgid "Recent Posts"
 msgstr "Legutóbbi bejegyzések"
 
@@ -12958,7 +12972,7 @@ msgstr "Visszavonás..."
 msgid "Rich Text"
 msgstr "Formázott szöveg"
 
-#: packages/admin/src/components/Widgets.tsx:114
+#: packages/admin/src/components/Widgets.tsx:116
 msgid "Rich text content"
 msgstr "Formázott szöveges tartalom"
 
@@ -13077,7 +13091,7 @@ msgstr "Mintatartalom"
 #: packages/admin/src/components/Redirects.tsx:313
 #: packages/admin/src/components/SaveButton.tsx:51
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:426
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Save"
 msgstr "Mentés"
 
@@ -13195,7 +13209,7 @@ msgstr "Mentéskor vázlat készül, amely nem jelenik meg a weboldalon. Az els�
 #: packages/admin/src/components/settings/EmailSettings.tsx:325
 #: packages/admin/src/components/TaxonomyManager.tsx:827
 #: packages/admin/src/components/users/UserDetail.tsx:321
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Saving..."
 msgstr "Mentés..."
 
@@ -13338,7 +13352,7 @@ msgstr "SCSS"
 #: packages/admin/src/components/ContentTypeEditor.tsx:108
 #: packages/admin/src/components/Settings.tsx:178
 #: packages/admin/src/components/Settings.tsx:178
-#: packages/admin/src/components/Widgets.tsx:167
+#: packages/admin/src/components/Widgets.tsx:169
 msgid "Search"
 msgstr "Keresés"
 
@@ -13442,7 +13456,7 @@ msgstr "Nyelv keresése…"
 msgid "Search for an IANA timezone (e.g., Europe/London)"
 msgstr "IANA-időzóna keresése (pl. Europe/Budapest)"
 
-#: packages/admin/src/components/Widgets.tsx:168
+#: packages/admin/src/components/Widgets.tsx:170
 msgid "Search form"
 msgstr "Keresőűrlap"
 
@@ -13663,7 +13677,7 @@ msgstr "{title} kijelölése"
 msgid "Select a collection"
 msgstr "Válassz gyűjteményt"
 
-#: packages/admin/src/components/Widgets.tsx:1043
+#: packages/admin/src/components/Widgets.tsx:1114
 msgid "Select a component..."
 msgstr "Komponens kiválasztása..."
 
@@ -13676,7 +13690,7 @@ msgstr "Válassz tartalomtípust"
 msgid "Select a location"
 msgstr "Válassz helyet"
 
-#: packages/admin/src/components/Widgets.tsx:1006
+#: packages/admin/src/components/Widgets.tsx:1077
 msgid "Select a menu..."
 msgstr "Menü kiválasztása..."
 
@@ -14045,15 +14059,15 @@ msgstr "Megjelenítés – {label}"
 msgid "Show changes"
 msgstr "Módosítások megjelenítése"
 
-#: packages/admin/src/components/Widgets.tsx:162
+#: packages/admin/src/components/Widgets.tsx:164
 msgid "Show count"
 msgstr "Darabszám megjelenítése"
 
-#: packages/admin/src/components/Widgets.tsx:146
+#: packages/admin/src/components/Widgets.tsx:148
 msgid "Show date"
 msgstr "Dátum megjelenítése"
 
-#: packages/admin/src/components/Widgets.tsx:155
+#: packages/admin/src/components/Widgets.tsx:157
 msgid "Show hierarchy"
 msgstr "Hierarchia megjelenítése"
 
@@ -14061,7 +14075,7 @@ msgstr "Hierarchia megjelenítése"
 msgid "Show older versions"
 msgstr "Régebbi verziók megjelenítése"
 
-#: packages/admin/src/components/Widgets.tsx:154
+#: packages/admin/src/components/Widgets.tsx:156
 msgid "Show post count"
 msgstr "Bejegyzések számának megjelenítése"
 
@@ -14069,7 +14083,7 @@ msgstr "Bejegyzések számának megjelenítése"
 msgid "Show settings"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:145
+#: packages/admin/src/components/Widgets.tsx:147
 msgid "Show thumbnails"
 msgstr "Bélyegképek megjelenítése"
 
@@ -14776,7 +14790,7 @@ msgid "Tagline"
 msgstr "Alcím"
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:214
-#: packages/admin/src/components/Widgets.tsx:159
+#: packages/admin/src/components/Widgets.tsx:161
 msgid "Tags"
 msgstr "Címkék"
 
@@ -15857,7 +15871,7 @@ msgstr "Ez a verzió nem látható a weboldalon"
 msgid "This video can't be played."
 msgstr "Ez a videó nem játszható le."
 
-#: packages/admin/src/components/Widgets.tsx:792
+#: packages/admin/src/components/Widgets.tsx:809
 msgid "This will delete the widget area and all its widgets. This action cannot be undone."
 msgstr "Ez törli a widgetterületet és az összes widgetjét. A művelet nem vonható vissza."
 
@@ -15913,7 +15927,7 @@ msgstr "Időzóna"
 #: packages/admin/src/components/ContentList.tsx:970
 #: packages/admin/src/components/SectionEditor.tsx:254
 #: packages/admin/src/components/Sections.tsx:258
-#: packages/admin/src/components/Widgets.tsx:978
+#: packages/admin/src/components/Widgets.tsx:1049
 msgid "Title"
 msgstr "Cím"
 
@@ -16364,6 +16378,7 @@ msgstr "Nincs mentve"
 
 #: packages/admin/src/components/ContentEditor.tsx:3270
 #: packages/admin/src/components/ContentEditor.tsx:3279
+#: packages/admin/src/components/Widgets.tsx:919
 msgid "Unsaved changes"
 msgstr "Nem mentett módosítások"
 
@@ -16401,9 +16416,9 @@ msgstr "Cím nélküli"
 msgid "Untitled file"
 msgstr "Cím nélküli fájl"
 
-#: packages/admin/src/components/Widgets.tsx:613
-#: packages/admin/src/components/Widgets.tsx:881
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:627
+#: packages/admin/src/components/Widgets.tsx:917
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "Untitled Widget"
 msgstr "Cím nélküli widget"
 
@@ -16652,7 +16667,7 @@ msgstr "URL és nyelv"
 msgid "URL Pattern"
 msgstr "URL-minta"
 
-#: packages/admin/src/components/Widgets.tsx:147
+#: packages/admin/src/components/Widgets.tsx:149
 msgid "URL template (e.g. /blog/:slug)"
 msgstr "URL-sablon (pl. /blog/:slug)"
 
@@ -16750,7 +16765,7 @@ msgstr "Használj kisbetűket, számokat és kötőjeleket, betűvel kezdve."
 #: packages/admin/src/components/BylineFormDialog.tsx:422
 #: packages/admin/src/components/MenuList.tsx:44
 #: packages/admin/src/components/Sections.tsx:100
-#: packages/admin/src/components/Widgets.tsx:198
+#: packages/admin/src/components/Widgets.tsx:200
 msgid "Use lowercase letters, numbers, and hyphens."
 msgstr "Használj kisbetűket, számokat és kötőjeleket."
 
@@ -17242,20 +17257,20 @@ msgstr "Széles"
 msgid "Wider"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:874
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:902
+#: packages/admin/src/components/Widgets.tsx:926
 msgid "widget"
 msgstr "widget"
 
-#: packages/admin/src/components/Widgets.tsx:283
+#: packages/admin/src/components/Widgets.tsx:295
 msgid "Widget added"
 msgstr "Widget hozzáadva"
 
-#: packages/admin/src/components/Widgets.tsx:264
+#: packages/admin/src/components/Widgets.tsx:276
 msgid "Widget area created"
 msgstr "Widgetterület létrehozva"
 
-#: packages/admin/src/components/Widgets.tsx:722
+#: packages/admin/src/components/Widgets.tsx:738
 msgid "Widget area deleted"
 msgstr "Widgetterület törölve"
 
@@ -17263,15 +17278,15 @@ msgstr "Widgetterület törölve"
 msgid "Widget areas"
 msgstr "Widgetterületek"
 
-#: packages/admin/src/components/Widgets.tsx:844
+#: packages/admin/src/components/Widgets.tsx:872
 msgid "Widget deleted"
 msgstr "Widget törölve"
 
-#: packages/admin/src/components/Widgets.tsx:981
+#: packages/admin/src/components/Widgets.tsx:1052
 msgid "Widget title"
 msgstr "Widget címe"
 
-#: packages/admin/src/components/Widgets.tsx:852
+#: packages/admin/src/components/Widgets.tsx:880
 msgid "Widget updated"
 msgstr "Widget frissítve"
 
@@ -17280,7 +17295,7 @@ msgstr "Widget frissítve"
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
 #: packages/admin/src/components/Sidebar.tsx:536
-#: packages/admin/src/components/Widgets.tsx:456
+#: packages/admin/src/components/Widgets.tsx:469
 #: packages/admin/src/components/WordPressImport.tsx:1209
 #: packages/admin/src/router.tsx:3551
 msgid "Widgets"
@@ -17356,7 +17371,7 @@ msgstr "Írj HTML-kódot…"
 msgid "Write JavaScript…"
 msgstr "Írj JavaScript-kódot…"
 
-#: packages/admin/src/components/Widgets.tsx:991
+#: packages/admin/src/components/Widgets.tsx:1062
 msgid "Write widget content..."
 msgstr "Widgettartalom írása..."
 
@@ -17380,7 +17395,7 @@ msgstr "xxxx xxxx xxxx xxxx xxxx xxxx"
 msgid "YAML"
 msgstr "YAML"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Yearly"
 msgstr "Évente"
 

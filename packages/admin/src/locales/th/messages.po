@@ -162,7 +162,7 @@ msgid "\"{0}\" will be removed from this menu. This action cannot be undone."
 msgstr ""
 
 #. placeholder {0}: widget.title || t`Untitled Widget`
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "\"{0}\" will be removed from this widget area. This action cannot be undone."
 msgstr ""
 
@@ -1411,7 +1411,7 @@ msgstr "ขั้นตอนหนึ่งล้มเหลวและจะ
 msgid "A value does not fit this site’s database"
 msgstr "ค่าไม่เหมาะกับฐานข้อมูลของไซต์นี้"
 
-#: packages/admin/src/components/Widgets.tsx:479
+#: packages/admin/src/components/Widgets.tsx:492
 msgid "A widget area is a place in your theme, such as a sidebar, that holds widgets."
 msgstr ""
 
@@ -1818,7 +1818,7 @@ msgstr "เพิ่มเทอม"
 msgid "Add to posts"
 msgstr "เพิ่มให้กับโพสต์"
 
-#: packages/admin/src/components/Widgets.tsx:472
+#: packages/admin/src/components/Widgets.tsx:485
 msgid "Add Widget Area"
 msgstr "เพิ่มพื้นที่วิดเจ็ต"
 
@@ -2293,7 +2293,7 @@ msgstr ""
 msgid "Another user already uses this email address. Enter a different one."
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:307
+#: packages/admin/src/components/Widgets.tsx:319
 msgid "Another widget area already uses this name. Enter a different one."
 msgstr ""
 
@@ -2318,7 +2318,7 @@ msgstr ""
 msgid "API Tokens"
 msgstr "API Tokens"
 
-#: packages/admin/src/components/Widgets.tsx:513
+#: packages/admin/src/components/Widgets.tsx:526
 msgid "Appears on posts and pages"
 msgstr "ปรากฏบนโพสต์และหน้า"
 
@@ -2394,7 +2394,7 @@ msgid "Archived"
 msgstr "เก็บถาวรแล้ว"
 
 #: packages/admin/src/components/AllowedTypesEditor.tsx:97
-#: packages/admin/src/components/Widgets.tsx:174
+#: packages/admin/src/components/Widgets.tsx:176
 msgid "Archives"
 msgstr "คลังเก็บถาวร"
 
@@ -2601,7 +2601,7 @@ msgstr "มีใน {0}"
 msgid "Available Providers"
 msgstr "ผู้ให้บริการที่ใช้ได้"
 
-#: packages/admin/src/components/Widgets.tsx:542
+#: packages/admin/src/components/Widgets.tsx:555
 msgid "Available Widgets"
 msgstr "วิดเจ็ตที่ใช้ได้"
 
@@ -2990,7 +2990,7 @@ msgstr ""
 #: packages/admin/src/components/TaxonomyManager.tsx:825
 #: packages/admin/src/components/TaxonomyManager.tsx:1021
 #: packages/admin/src/components/users/InviteUserModal.tsx:232
-#: packages/admin/src/components/Widgets.tsx:524
+#: packages/admin/src/components/Widgets.tsx:537
 #: packages/admin/src/components/WordPressImport.tsx:1967
 #: packages/admin/src/locales/KumoTranslationsProvider.tsx:14
 msgid "Cancel"
@@ -3061,7 +3061,7 @@ msgid "Capture is being prepared. Keep editing paused until setup is complete."
 msgstr "กำลังเตรียมการเก็บข้อมูล ให้หยุดการแก้ไขไว้จนกว่าการตั้งค่าจะเสร็จ"
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:205
-#: packages/admin/src/components/Widgets.tsx:151
+#: packages/admin/src/components/Widgets.tsx:153
 msgid "Categories"
 msgstr "หมวดหมู่"
 
@@ -3630,6 +3630,10 @@ msgstr ""
 msgid "Collapse details"
 msgstr "ย่อรายละเอียด"
 
+#: packages/admin/src/components/Widgets.tsx:951
+msgid "Collapsing this widget will discard your unsaved changes."
+msgstr ""
+
 #: packages/admin/src/components/users/InviteUserModal.tsx:187
 msgid "colleague@example.com"
 msgstr "colleague@example.com"
@@ -3772,7 +3776,7 @@ msgstr "เสร็จแล้ว"
 msgid "Complete signup"
 msgstr "ทำการสมัครให้เสร็จสิ้น"
 
-#: packages/admin/src/components/Widgets.tsx:1018
+#: packages/admin/src/components/Widgets.tsx:1089
 msgid "Component"
 msgstr "คอมโพเนนต์"
 
@@ -3860,12 +3864,12 @@ msgstr "เนื้อหา"
 #: packages/admin/src/components/Dashboard.tsx:499
 #: packages/admin/src/components/SectionEditor.tsx:197
 #: packages/admin/src/components/Sidebar.tsx:459
-#: packages/admin/src/components/Widgets.tsx:986
+#: packages/admin/src/components/Widgets.tsx:1057
 #: packages/admin/src/router.tsx:622
 msgid "Content"
 msgstr "เนื้อหา"
 
-#: packages/admin/src/components/Widgets.tsx:113
+#: packages/admin/src/components/Widgets.tsx:115
 msgid "Content Block"
 msgstr "บล็อกเนื้อหา"
 
@@ -4280,7 +4284,7 @@ msgstr "จำนวน"
 #: packages/admin/src/components/MenuList.tsx:244
 #: packages/admin/src/components/Redirects.tsx:314
 #: packages/admin/src/components/TaxonomyManager.tsx:827
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Create"
 msgstr "สร้าง"
 
@@ -4437,7 +4441,7 @@ msgstr "สร้างเทอมของอนุกรมวิธานแ
 msgid "Create Token"
 msgstr "สร้างโทเค็น"
 
-#: packages/admin/src/components/Widgets.tsx:477
+#: packages/admin/src/components/Widgets.tsx:490
 msgid "Create Widget Area"
 msgstr "สร้างพื้นที่วิดเจ็ต"
 
@@ -4527,7 +4531,7 @@ msgstr "กำลังสร้างสำเนาที่ครอบตั
 #: packages/admin/src/components/Sections.tsx:306
 #: packages/admin/src/components/settings/ApiTokenSettings.tsx:561
 #: packages/admin/src/components/TaxonomyManager.tsx:1023
-#: packages/admin/src/components/Widgets.tsx:530
+#: packages/admin/src/components/Widgets.tsx:543
 msgid "Creating..."
 msgstr "กำลังสร้าง..."
 
@@ -4751,8 +4755,8 @@ msgstr "กำหนดไว้ในโค้ด"
 #: packages/admin/src/components/TaxonomyManager.tsx:448
 #: packages/admin/src/components/TaxonomyManager.tsx:1414
 #: packages/admin/src/components/TaxonomyManager.tsx:1430
-#: packages/admin/src/components/Widgets.tsx:793
-#: packages/admin/src/components/Widgets.tsx:915
+#: packages/admin/src/components/Widgets.tsx:810
+#: packages/admin/src/components/Widgets.tsx:971
 #: packages/admin/src/routes/byline-schema.tsx:359
 #: packages/admin/src/routes/byline-schema.tsx:454
 msgid "Delete"
@@ -4778,7 +4782,7 @@ msgstr "ลบ “{0}” หรือไม่?"
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:343
 #: packages/admin/src/components/settings/BackupSettings.tsx:329
 #: packages/admin/src/components/TaxonomyManager.tsx:445
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:926
 #: packages/admin/src/routes/byline-schema.tsx:451
 msgid "Delete {0}"
 msgstr "ลบ {0}"
@@ -4794,7 +4798,7 @@ msgid "Delete {0} menu"
 msgstr "ลบเมนู {0}"
 
 #. placeholder {0}: area.label
-#: packages/admin/src/components/Widgets.tsx:741
+#: packages/admin/src/components/Widgets.tsx:757
 msgid "Delete {0} widget area"
 msgstr "ลบพื้นที่วิดเจ็ต {0}"
 
@@ -4943,11 +4947,11 @@ msgstr "ลบอนุกรมวิธาน"
 msgid "Delete video"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:791
+#: packages/admin/src/components/Widgets.tsx:808
 msgid "Delete Widget Area?"
 msgstr "ลบพื้นที่วิดเจ็ตหรือไม่?"
 
-#: packages/admin/src/components/Widgets.tsx:913
+#: packages/admin/src/components/Widgets.tsx:969
 msgid "Delete widget?"
 msgstr ""
 
@@ -4988,8 +4992,8 @@ msgstr "การลบ \"{0}\" จะลบ{1, plural, one {ค่าที่�
 #: packages/admin/src/components/settings/BackupSettings.tsx:370
 #: packages/admin/src/components/TaxonomyManager.tsx:1415
 #: packages/admin/src/components/TaxonomyManager.tsx:1431
-#: packages/admin/src/components/Widgets.tsx:794
-#: packages/admin/src/components/Widgets.tsx:916
+#: packages/admin/src/components/Widgets.tsx:811
+#: packages/admin/src/components/Widgets.tsx:972
 #: packages/admin/src/routes/bylines.tsx:540
 msgid "Deleting..."
 msgstr "กำลังลบ..."
@@ -5065,7 +5069,7 @@ msgstr "อธิบายว่าส่วนนี้มีไว้เพื
 #: packages/admin/src/components/RegistryPluginDetail.tsx:909
 #: packages/admin/src/components/SectionEditor.tsx:278
 #: packages/admin/src/components/Sections.tsx:289
-#: packages/admin/src/components/Widgets.tsx:511
+#: packages/admin/src/components/Widgets.tsx:524
 msgid "Description"
 msgstr "คำอธิบาย"
 
@@ -5174,6 +5178,8 @@ msgid "Disallow AI training"
 msgstr ""
 
 #: packages/admin/src/components/MediaDetailPanel.tsx:1886
+#: packages/admin/src/components/Widgets.tsx:952
+#: packages/admin/src/components/Widgets.tsx:954
 msgid "Discard"
 msgstr "ละทิ้ง"
 
@@ -5189,6 +5195,10 @@ msgstr "ละทิ้งการเปลี่ยนแปลงหรือ
 #: packages/admin/src/components/ContentSettingsPanel.tsx:348
 msgid "Discard draft changes?"
 msgstr "ละทิ้งการเปลี่ยนแปลงในฉบับร่าง?"
+
+#: packages/admin/src/components/Widgets.tsx:950
+msgid "Discard widget changes?"
+msgstr ""
 
 #: packages/admin/src/components/ContentSettingsPanel.tsx:351
 #: packages/admin/src/components/MediaDetailPanel.tsx:1887
@@ -5223,15 +5233,15 @@ msgstr "ปิดข้อผิดพลาดของส่วน"
 msgid "Dismiss table paste error"
 msgstr "ปิดข้อผิดพลาดการวางตาราง"
 
-#: packages/admin/src/components/Widgets.tsx:142
+#: packages/admin/src/components/Widgets.tsx:144
 msgid "Display a list of recent posts"
 msgstr "แสดงรายการโพสต์ล่าสุด"
 
-#: packages/admin/src/components/Widgets.tsx:120
+#: packages/admin/src/components/Widgets.tsx:122
 msgid "Display a navigation menu"
 msgstr "แสดงเมนูนำทาง"
 
-#: packages/admin/src/components/Widgets.tsx:152
+#: packages/admin/src/components/Widgets.tsx:154
 msgid "Display category list"
 msgstr "แสดงรายการหมวดหมู่"
 
@@ -5248,7 +5258,7 @@ msgstr "ขนาดการแสดงผล"
 msgid "Display Size"
 msgstr "ขนาดที่แสดง"
 
-#: packages/admin/src/components/Widgets.tsx:160
+#: packages/admin/src/components/Widgets.tsx:162
 msgid "Display tag cloud"
 msgstr "แสดงแท็กคลาวด์"
 
@@ -5424,7 +5434,7 @@ msgstr "ลากและวางไฟล์ที่นี่"
 msgid "Drag and drop or click to browse (.xml)"
 msgstr "ลากแล้ววางหรือคลิกเพื่อเลือกไฟล์ (.xml)"
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drag here to add"
 msgstr "ลากมาที่นี่เพื่อเพิ่ม"
 
@@ -5435,15 +5445,15 @@ msgstr "ลากเพื่อจัดเรียงใหม่"
 #. placeholder {0}: field.label
 #. placeholder {0}: widget.title ?? t`widget`
 #: packages/admin/src/components/ContentTypeEditor.tsx:967
-#: packages/admin/src/components/Widgets.tsx:874
+#: packages/admin/src/components/Widgets.tsx:902
 msgid "Drag to reorder {0}"
 msgstr "ลากเพื่อจัดเรียง {0} ใหม่"
 
-#: packages/admin/src/components/Widgets.tsx:781
+#: packages/admin/src/components/Widgets.tsx:798
 msgid "Drag widgets here to add them"
 msgstr "ลากวิดเจ็ตมาที่นี่เพื่อเพิ่ม"
 
-#: packages/admin/src/components/Widgets.tsx:543
+#: packages/admin/src/components/Widgets.tsx:556
 msgid "Drag widgets into an area to add them"
 msgstr "ลากวิดเจ็ตไปยังพื้นที่เพื่อเพิ่ม"
 
@@ -5467,7 +5477,7 @@ msgstr "วางไฟล์เพื่ออัปโหลด"
 msgid "Drop one image at a time."
 msgstr "วางรูปภาพครั้งละหนึ่งภาพ"
 
-#: packages/admin/src/components/Widgets.tsx:777
+#: packages/admin/src/components/Widgets.tsx:794
 msgid "Drop to add widget"
 msgstr "วางเพื่อเพิ่มวิดเจ็ต"
 
@@ -6070,7 +6080,7 @@ msgstr ""
 #: packages/admin/src/components/MenuEditor.tsx:254
 #: packages/admin/src/components/MenuList.tsx:40
 #: packages/admin/src/components/TaxonomyManager.tsx:119
-#: packages/admin/src/components/Widgets.tsx:200
+#: packages/admin/src/components/Widgets.tsx:202
 msgid "Enter a label."
 msgstr ""
 
@@ -6083,7 +6093,7 @@ msgstr ""
 #: packages/admin/src/components/RelationForm.tsx:194
 #: packages/admin/src/components/TaxonomyManager.tsx:104
 #: packages/admin/src/components/TaxonomyManager.tsx:124
-#: packages/admin/src/components/Widgets.tsx:196
+#: packages/admin/src/components/Widgets.tsx:198
 msgid "Enter a name."
 msgstr ""
 
@@ -6260,11 +6270,11 @@ msgstr "รายการฝั่งที่ลิงก์"
 msgid "Error"
 msgstr "ข้อผิดพลาด"
 
-#: packages/admin/src/components/Widgets.tsx:287
+#: packages/admin/src/components/Widgets.tsx:299
 msgid "Error adding widget"
 msgstr "เกิดข้อผิดพลาดในการเพิ่มวิดเจ็ต"
 
-#: packages/admin/src/components/Widgets.tsx:365
+#: packages/admin/src/components/Widgets.tsx:377
 msgid "Error reordering widgets"
 msgstr "เกิดข้อผิดพลาดในการจัดเรียงวิดเจ็ตใหม่"
 
@@ -6272,7 +6282,7 @@ msgstr "เกิดข้อผิดพลาดในการจัดเร
 msgid "Error saving section"
 msgstr "เกิดข้อผิดพลาดในการบันทึกส่วน"
 
-#: packages/admin/src/components/Widgets.tsx:856
+#: packages/admin/src/components/Widgets.tsx:884
 msgid "Error updating widget"
 msgstr "เกิดข้อผิดพลาดในการอัปเดตวิดเจ็ต"
 
@@ -7953,7 +7963,7 @@ msgstr "กลุ่ม"
 msgid "Group (optional)"
 msgstr "กลุ่ม (ไม่บังคับ)"
 
-#: packages/admin/src/components/Widgets.tsx:178
+#: packages/admin/src/components/Widgets.tsx:180
 msgid "Group by"
 msgstr "จัดกลุ่มตาม"
 
@@ -8872,6 +8882,10 @@ msgstr "JSX"
 msgid "Keep aspect ratio"
 msgstr "คงอัตราส่วนภาพ"
 
+#: packages/admin/src/components/Widgets.tsx:953
+msgid "Keep editing"
+msgstr ""
+
 #: packages/admin/src/components/settings/MediaUsageSettings.tsx:316
 msgid "Keep editing paused and deploy a compatible EmDash version before continuing."
 msgstr "หยุดการแก้ไขไว้ก่อน แล้วดีพลอย EmDash เวอร์ชันที่รองรับก่อนดำเนินการต่อ"
@@ -8940,7 +8954,7 @@ msgstr "Kotlin"
 #: packages/admin/src/components/MenuList.tsx:203
 #: packages/admin/src/components/MenuList.tsx:206
 #: packages/admin/src/components/TaxonomyManager.tsx:962
-#: packages/admin/src/components/Widgets.tsx:501
+#: packages/admin/src/components/Widgets.tsx:514
 #: packages/admin/src/routes/byline-schema.tsx:224
 msgid "Label"
 msgstr "ป้ายกำกับ"
@@ -9072,7 +9086,7 @@ msgstr "ไลบรารี"
 msgid "License"
 msgstr "สัญญาอนุญาต"
 
-#: packages/admin/src/components/Widgets.tsx:181
+#: packages/admin/src/components/Widgets.tsx:183
 msgid "Limit"
 msgstr "จำนวนสูงสุด"
 
@@ -9366,7 +9380,7 @@ msgstr "กำลังโหลดแผนการนำเข้า…"
 msgid "Loading usage"
 msgstr "กำลังโหลดข้อมูลการใช้งาน"
 
-#: packages/admin/src/components/Widgets.tsx:440
+#: packages/admin/src/components/Widgets.tsx:452
 msgid "Loading widgets..."
 msgstr "กำลังโหลดวิดเจ็ต..."
 
@@ -9490,7 +9504,7 @@ msgstr "Lua"
 msgid "Main library"
 msgstr "คลังหลัก"
 
-#: packages/admin/src/components/Widgets.tsx:504
+#: packages/admin/src/components/Widgets.tsx:517
 msgid "Main Sidebar"
 msgstr "แถบด้านข้างหลัก"
 
@@ -9508,7 +9522,7 @@ msgstr "จัดการ {0} สำหรับ {1}"
 msgid "Manage bylines in {entryLocale}"
 msgstr "จัดการชื่อผู้เขียนใน {entryLocale}"
 
-#: packages/admin/src/components/Widgets.tsx:458
+#: packages/admin/src/components/Widgets.tsx:471
 msgid "Manage content widgets in your widget areas"
 msgstr "จัดการวิดเจ็ตเนื้อหาในพื้นที่วิดเจ็ตของคุณ"
 
@@ -9620,7 +9634,7 @@ msgstr "สูงสุด"
 msgid "Maximum blocks"
 msgstr "จำนวนบล็อกสูงสุด"
 
-#: packages/admin/src/components/Widgets.tsx:163
+#: packages/admin/src/components/Widgets.tsx:165
 msgid "Maximum tags"
 msgstr "จำนวนแท็กสูงสุด"
 
@@ -9740,8 +9754,8 @@ msgstr ""
 msgid "Medium section heading"
 msgstr "หัวข้อส่วนขนาดกลาง"
 
-#: packages/admin/src/components/Widgets.tsx:119
-#: packages/admin/src/components/Widgets.tsx:1001
+#: packages/admin/src/components/Widgets.tsx:121
+#: packages/admin/src/components/Widgets.tsx:1072
 msgid "Menu"
 msgstr "เมนู"
 
@@ -9890,11 +9904,11 @@ msgstr "แก้ไขสคีมาของคอลเลกชัน"
 msgid "Month"
 msgstr "เดือน"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Monthly"
 msgstr "รายเดือน"
 
-#: packages/admin/src/components/Widgets.tsx:175
+#: packages/admin/src/components/Widgets.tsx:177
 msgid "Monthly/yearly archives"
 msgstr "คลังรายเดือน/รายปี"
 
@@ -10172,7 +10186,7 @@ msgstr "My Awesome Blog"
 #: packages/admin/src/components/ThemeMarketplaceBrowse.tsx:37
 #: packages/admin/src/components/users/UserDetail.tsx:143
 #: packages/admin/src/components/users/UserDetail.tsx:150
-#: packages/admin/src/components/Widgets.tsx:491
+#: packages/admin/src/components/Widgets.tsx:504
 msgid "Name"
 msgstr "ชื่อ"
 
@@ -10784,7 +10798,7 @@ msgstr "ยังไม่มีผู้ใช้"
 msgid "No versions yet"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:580
+#: packages/admin/src/components/Widgets.tsx:593
 msgid "No widget areas yet. Create one to get started."
 msgstr "ยังไม่มีพื้นที่วิดเจ็ต สร้างขึ้นมาเพื่อเริ่มต้นใช้งาน"
 
@@ -10882,7 +10896,7 @@ msgstr "ขณะนี้ · {time}"
 msgid "Number"
 msgstr "ตัวเลข"
 
-#: packages/admin/src/components/Widgets.tsx:144
+#: packages/admin/src/components/Widgets.tsx:146
 msgid "Number of posts"
 msgstr "จำนวนโพสต์"
 
@@ -11448,7 +11462,7 @@ msgstr "การเลือกรายการที่รายการน
 msgid "picks {0}"
 msgstr "เลือก {0}"
 
-#: packages/admin/src/components/Widgets.tsx:170
+#: packages/admin/src/components/Widgets.tsx:172
 msgid "Placeholder text"
 msgstr "ข้อความตัวอย่าง"
 
@@ -12085,7 +12099,7 @@ msgstr "กิจกรรมล่าสุด"
 msgid "Recent exports"
 msgstr "การส่งออกล่าสุด"
 
-#: packages/admin/src/components/Widgets.tsx:141
+#: packages/admin/src/components/Widgets.tsx:143
 msgid "Recent Posts"
 msgstr "โพสต์ล่าสุด"
 
@@ -12958,7 +12972,7 @@ msgstr "กำลังเพิกถอน..."
 msgid "Rich Text"
 msgstr "Rich Text"
 
-#: packages/admin/src/components/Widgets.tsx:114
+#: packages/admin/src/components/Widgets.tsx:116
 msgid "Rich text content"
 msgstr "เนื้อหา Rich Text"
 
@@ -13077,7 +13091,7 @@ msgstr "เนื้อหาตัวอย่าง"
 #: packages/admin/src/components/Redirects.tsx:313
 #: packages/admin/src/components/SaveButton.tsx:51
 #: packages/admin/src/components/settings/AllowedDomainsSettings.tsx:426
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Save"
 msgstr "บันทึก"
 
@@ -13195,7 +13209,7 @@ msgstr ""
 #: packages/admin/src/components/settings/EmailSettings.tsx:325
 #: packages/admin/src/components/TaxonomyManager.tsx:827
 #: packages/admin/src/components/users/UserDetail.tsx:321
-#: packages/admin/src/components/Widgets.tsx:1070
+#: packages/admin/src/components/Widgets.tsx:1141
 msgid "Saving..."
 msgstr "กำลังบันทึก..."
 
@@ -13338,7 +13352,7 @@ msgstr "SCSS"
 #: packages/admin/src/components/ContentTypeEditor.tsx:108
 #: packages/admin/src/components/Settings.tsx:178
 #: packages/admin/src/components/Settings.tsx:178
-#: packages/admin/src/components/Widgets.tsx:167
+#: packages/admin/src/components/Widgets.tsx:169
 msgid "Search"
 msgstr "ค้นหา"
 
@@ -13442,7 +13456,7 @@ msgstr "ค้นหาภาษา…"
 msgid "Search for an IANA timezone (e.g., Europe/London)"
 msgstr "ค้นหาเขตเวลา IANA (เช่น Europe/London)"
 
-#: packages/admin/src/components/Widgets.tsx:168
+#: packages/admin/src/components/Widgets.tsx:170
 msgid "Search form"
 msgstr "แบบฟอร์มค้นหา"
 
@@ -13663,7 +13677,7 @@ msgstr "เลือก {title}"
 msgid "Select a collection"
 msgstr "เลือกคอลเลกชัน"
 
-#: packages/admin/src/components/Widgets.tsx:1043
+#: packages/admin/src/components/Widgets.tsx:1114
 msgid "Select a component..."
 msgstr "เลือกคอมโพเนนต์..."
 
@@ -13676,7 +13690,7 @@ msgstr "เลือกประเภทเนื้อหา"
 msgid "Select a location"
 msgstr "เลือกตำแหน่งที่จัดเก็บ"
 
-#: packages/admin/src/components/Widgets.tsx:1006
+#: packages/admin/src/components/Widgets.tsx:1077
 msgid "Select a menu..."
 msgstr "เลือกเมนู..."
 
@@ -14045,15 +14059,15 @@ msgstr ""
 msgid "Show changes"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:162
+#: packages/admin/src/components/Widgets.tsx:164
 msgid "Show count"
 msgstr "แสดงจำนวน"
 
-#: packages/admin/src/components/Widgets.tsx:146
+#: packages/admin/src/components/Widgets.tsx:148
 msgid "Show date"
 msgstr "แสดงวันที่"
 
-#: packages/admin/src/components/Widgets.tsx:155
+#: packages/admin/src/components/Widgets.tsx:157
 msgid "Show hierarchy"
 msgstr "แสดงลำดับชั้น"
 
@@ -14061,7 +14075,7 @@ msgstr "แสดงลำดับชั้น"
 msgid "Show older versions"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:154
+#: packages/admin/src/components/Widgets.tsx:156
 msgid "Show post count"
 msgstr "แสดงจำนวนโพสต์"
 
@@ -14069,7 +14083,7 @@ msgstr "แสดงจำนวนโพสต์"
 msgid "Show settings"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:145
+#: packages/admin/src/components/Widgets.tsx:147
 msgid "Show thumbnails"
 msgstr "แสดงภาพขนาดย่อ"
 
@@ -14776,7 +14790,7 @@ msgid "Tagline"
 msgstr "คำโปรย"
 
 #: packages/admin/src/components/AdminCommandPalette.tsx:214
-#: packages/admin/src/components/Widgets.tsx:159
+#: packages/admin/src/components/Widgets.tsx:161
 msgid "Tags"
 msgstr "แท็ก"
 
@@ -15857,7 +15871,7 @@ msgstr "เวอร์ชันนี้ไม่แสดงบนเว็บ
 msgid "This video can't be played."
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:792
+#: packages/admin/src/components/Widgets.tsx:809
 msgid "This will delete the widget area and all its widgets. This action cannot be undone."
 msgstr "การดำเนินการนี้จะลบพื้นที่วิดเจ็ตและวิดเจ็ตทั้งหมดในนั้น การดำเนินการนี้ไม่สามารถยกเลิกได้"
 
@@ -15913,7 +15927,7 @@ msgstr "เขตเวลา"
 #: packages/admin/src/components/ContentList.tsx:970
 #: packages/admin/src/components/SectionEditor.tsx:254
 #: packages/admin/src/components/Sections.tsx:258
-#: packages/admin/src/components/Widgets.tsx:978
+#: packages/admin/src/components/Widgets.tsx:1049
 msgid "Title"
 msgstr "ชื่อ"
 
@@ -16364,6 +16378,7 @@ msgstr ""
 
 #: packages/admin/src/components/ContentEditor.tsx:3270
 #: packages/admin/src/components/ContentEditor.tsx:3279
+#: packages/admin/src/components/Widgets.tsx:919
 msgid "Unsaved changes"
 msgstr ""
 
@@ -16401,9 +16416,9 @@ msgstr "ไม่มีชื่อ"
 msgid "Untitled file"
 msgstr "ไฟล์ไม่มีชื่อ"
 
-#: packages/admin/src/components/Widgets.tsx:613
-#: packages/admin/src/components/Widgets.tsx:881
-#: packages/admin/src/components/Widgets.tsx:914
+#: packages/admin/src/components/Widgets.tsx:627
+#: packages/admin/src/components/Widgets.tsx:917
+#: packages/admin/src/components/Widgets.tsx:970
 msgid "Untitled Widget"
 msgstr "วิดเจ็ตไม่มีชื่อ"
 
@@ -16652,7 +16667,7 @@ msgstr "URL และภาษา"
 msgid "URL Pattern"
 msgstr "รูปแบบ URL"
 
-#: packages/admin/src/components/Widgets.tsx:147
+#: packages/admin/src/components/Widgets.tsx:149
 msgid "URL template (e.g. /blog/:slug)"
 msgstr ""
 
@@ -16750,7 +16765,7 @@ msgstr "ใช้ตัวอักษรพิมพ์เล็ก ตัว�
 #: packages/admin/src/components/BylineFormDialog.tsx:422
 #: packages/admin/src/components/MenuList.tsx:44
 #: packages/admin/src/components/Sections.tsx:100
-#: packages/admin/src/components/Widgets.tsx:198
+#: packages/admin/src/components/Widgets.tsx:200
 msgid "Use lowercase letters, numbers, and hyphens."
 msgstr ""
 
@@ -17242,20 +17257,20 @@ msgstr "กว้าง"
 msgid "Wider"
 msgstr ""
 
-#: packages/admin/src/components/Widgets.tsx:874
-#: packages/admin/src/components/Widgets.tsx:889
+#: packages/admin/src/components/Widgets.tsx:902
+#: packages/admin/src/components/Widgets.tsx:926
 msgid "widget"
 msgstr "วิดเจ็ต"
 
-#: packages/admin/src/components/Widgets.tsx:283
+#: packages/admin/src/components/Widgets.tsx:295
 msgid "Widget added"
 msgstr "เพิ่มวิดเจ็ตแล้ว"
 
-#: packages/admin/src/components/Widgets.tsx:264
+#: packages/admin/src/components/Widgets.tsx:276
 msgid "Widget area created"
 msgstr "สร้างพื้นที่วิดเจ็ตแล้ว"
 
-#: packages/admin/src/components/Widgets.tsx:722
+#: packages/admin/src/components/Widgets.tsx:738
 msgid "Widget area deleted"
 msgstr "ลบพื้นที่วิดเจ็ตแล้ว"
 
@@ -17263,15 +17278,15 @@ msgstr "ลบพื้นที่วิดเจ็ตแล้ว"
 msgid "Widget areas"
 msgstr "พื้นที่วิดเจ็ต"
 
-#: packages/admin/src/components/Widgets.tsx:844
+#: packages/admin/src/components/Widgets.tsx:872
 msgid "Widget deleted"
 msgstr "ลบวิดเจ็ตแล้ว"
 
-#: packages/admin/src/components/Widgets.tsx:981
+#: packages/admin/src/components/Widgets.tsx:1052
 msgid "Widget title"
 msgstr "ชื่อวิดเจ็ต"
 
-#: packages/admin/src/components/Widgets.tsx:852
+#: packages/admin/src/components/Widgets.tsx:880
 msgid "Widget updated"
 msgstr "อัปเดตวิดเจ็ตแล้ว"
 
@@ -17280,7 +17295,7 @@ msgstr "อัปเดตวิดเจ็ตแล้ว"
 #: packages/admin/src/components/settings/transfer/labels.ts:31
 #: packages/admin/src/components/settings/transfer/labels.ts:91
 #: packages/admin/src/components/Sidebar.tsx:536
-#: packages/admin/src/components/Widgets.tsx:456
+#: packages/admin/src/components/Widgets.tsx:469
 #: packages/admin/src/components/WordPressImport.tsx:1209
 #: packages/admin/src/router.tsx:3551
 msgid "Widgets"
@@ -17356,7 +17371,7 @@ msgstr "เขียน HTML…"
 msgid "Write JavaScript…"
 msgstr "เขียน JavaScript…"
 
-#: packages/admin/src/components/Widgets.tsx:991
+#: packages/admin/src/components/Widgets.tsx:1062
 msgid "Write widget content..."
 msgstr "เขียนเนื้อหาวิดเจ็ต..."
 
@@ -17380,7 +17395,7 @@ msgstr "xxxx xxxx xxxx xxxx xxxx xxxx"
 msgid "YAML"
 msgstr "YAML"
 
-#: packages/admin/src/components/Widgets.tsx:179
+#: packages/admin/src/components/Widgets.tsx:181
 msgid "Yearly"
 msgstr "รายปี"
 
