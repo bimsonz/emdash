@@ -21,6 +21,8 @@ vi.mock("@tanstack/react-router", async () => {
 	const actual = await vi.importActual("@tanstack/react-router");
 	return {
 		...actual,
+		// Widgets guards unsaved edits with UnsavedChangesGuard, whose useBlocker needs a router.
+		useBlocker: () => ({ status: "idle" }),
 		Link: ({
 			children,
 			to,
